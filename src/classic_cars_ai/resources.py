@@ -2,14 +2,14 @@ import json
 from pathlib import Path
 from typing import Any
 
-class ResourcesManager:
+class ResourceManager:
     def __init__(self, res_dir: Path, lang: str) -> None:
         self.res_path = res_dir
         self.lan = lang
 
-        self.ui: dict[str, str] = self._json_load(f"ui_{lang}.json")
+        self.ui: dict[str, str] = self._load_json(f"ui_{lang}.json")
         self.questions: dict[str, dict[str, Any]] = self._load_json(f"questions_{lang}.json")
-        self.cars: dict[str, dict[str, str]] = self._load_json(f"cars_{lang}.jsno")
+        self.cars: dict[str, dict[str, str]] = self._load_json(f"cars_{lang}.json")
 
     def _load_json(self, filename: str) -> dict[str, Any]:
         file_path = self.res_path / filename

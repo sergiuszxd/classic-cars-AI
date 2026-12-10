@@ -2,7 +2,7 @@ from pathlib import Path
 from typing import Literal
 import clips
 
-EngineStatus = Literal["QUESION", "CONCLUSION", "EMPTY"]
+EngineStatus = Literal["QUESTION", "CONCLUSION", "EMPTY"]
 
 class ExpertEngine:
     def __init__(self, kb_dir: Path) -> None:
@@ -19,7 +19,7 @@ class ExpertEngine:
 
         self.env.load(str(templates_path))
 
-        for clp_file in sorted(self.kb_dir.glob(".clp")):
+        for clp_file in sorted(self.kb_dir.glob("*.clp")):
             if clp_file.name != "templates.clp":
                 self.env.load(str(clp_file))
 
