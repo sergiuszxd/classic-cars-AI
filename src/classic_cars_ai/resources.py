@@ -2,7 +2,7 @@ import json
 from pathlib import Path
 from typing import Any
 
-class Resources:
+class ResourcesManager:
     def __init__(self, res_dir: Path, lang: str) -> None:
         self.res_path = res_dir
         self.lan = lang
