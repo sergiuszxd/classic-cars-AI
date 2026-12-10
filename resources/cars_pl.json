@@ -1,0 +1,13 @@
+{
+    "fox-body-mustang": {
+    "name": "Ford Mustang (generacja Fox Body, 1979–1993)",
+    "tagline": "Hałas, dym i dozgonny szacunek na dzielnicy.",
+    "description": "Klasyczny amerykański pony car z przełomu lat 80. i 90. Idealny, jeśli szukasz taniego V8, prostoty konstrukcji i nie boisz się palić gumy pod lokalnym barem."
+    },
+
+    "mercedes-300td": {
+    "name": "Mercedes-Benz 300TD (W123)",
+    "tagline": "Niezniszczalny czołg, który pojedzie nawet na oleju po frytkach.",
+    "description": "Legendarny wolnossący diesel z lat 70./80. Wolny jak żółw, ale przeżyje wszystko, a jego silnik przepali niemal każde paliwo."
+    }
+}

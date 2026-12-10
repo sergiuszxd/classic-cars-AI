@@ -1,0 +1,9 @@
+{
+    "window_title": "System Ekspercki: Dobór Klasycznego Samochodu",
+    "header_question": "Odpowiedz na pytanie, aby zawęzić wybór:",
+    "header_result": "Twoja idealna rekomendacja klasyka:",
+    "btn_next": "Dalej",
+    "btn_restart": "Zacznij od nowa",
+    "validation_empty": "Wybierz przynajmniej jedną opcję przed przejściem dalej.",
+    "error_no_conclusion": "Brak dopasowania w bazie wiedzy dla podanych odpowiedzi."
+}

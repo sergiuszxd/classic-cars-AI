@@ -1,0 +1,21 @@
+{
+    "Q_CEL_ZAKUPU": {
+        "text": "Dlaczego właściwie chcesz kupić klasyczny samochód?",
+        "type": "single",
+        "options": {
+            "nuda-niezawodnosci": "Niezawodność i wygoda współczesnych aut mnie nudzą",
+            "manifest": "Chyba chcę coś tym komuś udowodnić",
+            "brak-duszy": "Nowe samochody po prostu nie mają duszy"
+        }
+    },
+
+    "Q_OPONY": {
+        "text": "Czego oczekujesz od opon? (możesz zaznaczyć kilka cech)",
+        "type": "multiple",
+        "options": {
+        "halas-dym": "Ma być dużo hałasu i dymu spod kół",
+        "szacunek-osiedla": "Dozgonnego szacunku na osiedlu przyczep kempingowych",
+        "olej-smazalniczy": "Chcę móc jeździć na zużytym oleju ze smażalni"
+        }
+    }
+}
