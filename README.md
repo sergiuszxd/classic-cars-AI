@@ -15,13 +15,13 @@ inspirowany schematem decyzyjnym *"What Classic Car Should I Buy?"*.
 
 ## Architektura projektu
 Projekt został podzielony na trzy niezależne warstwy z separacją bazy wiedzy od interfejsu i sterowania
-    * `knowledge_base/` - baza wiedzy zawierająca reguły dialogowe (`templates.clp`) oraz reguły wnioskujące w język CLIPS
-    * `recources/` - pliki zasobowe w formacie JSON zawierające pytania (`questions_pl.json`), modele samochodów (`cars_pl.json`) oraz elementy interfejsu użytkownika (`ui_pl.json`) w wersji polskiej
-    * `src/classic_cars_ai` - warstwa interfejsu użytkownika oraz komunikacji z silnikiem wnioskującym:
-        * `engine.py` - obsługa środowiska `clipspy`, ładowanie bazy wiedzy, odczyt stanu wnioskowania i assercja faktów,
-        * `resources.py` - pobieranie i udostępnianie zasobów zawartych w plikach JSON,
-        * `gui.py` - interfejs graficzny (`tkinter`) generujący ekran z informacjami oraz przyciski do wyboru odpowiedzi na pytania,
-        * `main.py` - główny plik aplikacji.
+* `knowledge_base/` - baza wiedzy zawierająca reguły dialogowe (`templates.clp`) oraz reguły wnioskujące w język CLIPS
+* `recources/` - pliki zasobowe w formacie JSON zawierające pytania (`questions_pl.json`), modele samochodów (`cars_pl.json`) oraz elementy interfejsu użytkownika (`ui_pl.json`) w wersji polskiej
+* `src/classic_cars_ai` - warstwa interfejsu użytkownika oraz komunikacji z silnikiem wnioskującym:
+    * `engine.py` - obsługa środowiska `clipspy`, ładowanie bazy wiedzy, odczyt stanu wnioskowania i assercja faktów,
+    * `resources.py` - pobieranie i udostępnianie zasobów zawartych w plikach JSON,
+    * `gui.py` - interfejs graficzny (`tkinter`) generujący ekran z informacjami oraz przyciski do wyboru odpowiedzi na pytania,
+    * `main.py` - główny plik aplikacji.
 
 ## Uruchomienie projektu
 
