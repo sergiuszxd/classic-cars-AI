@@ -2,6 +2,9 @@
    (slot atrybut)
    (slot wartosc))
 
+(deftemplate profil
+   (slot kategoria))
+
 (deftemplate pytanie
    (slot id))
 
