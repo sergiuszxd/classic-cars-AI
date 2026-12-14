@@ -1,7 +1,7 @@
 [project]
 name = "classic-cars-ai"
 version = "0.1.0"
-description = "Add your description here"
+description = "System ekspercki doboru klasycznego samochodu"
 readme = "README.md"
 requires-python = ">=3.13"
 dependencies = [
@@ -14,3 +14,8 @@ classic-cars-ai = "classic_cars_ai:main"
 [build-system]
 requires = ["uv_build>=0.13.13,<0.14.0"]
 build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "pyinstaller>=6.22.3",
+]
