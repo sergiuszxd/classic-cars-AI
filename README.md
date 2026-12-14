@@ -25,7 +25,30 @@ Projekt został podzielony na trzy niezależne warstwy z separacją bazy wiedzy 
 
 ## Uruchomienie projektu
 
-### Wersja źródłowa (przy użyciu `uv`)
+### 1. Plik wykonywalny (bez instalowania Pythona oraz bibliotek)
+Skompilowany program znajduje się w katalogu `dist/`.
+1. Pobranie całej zawartości folderu `dist/` (plik wykonywalny musi znajdować się w jednym katalogu z foldermi `knowledge_base` oraz `resources`).
+2. Uruchamianie:
+    * **Linux:**
+    ```bash
+    cd dist 
+    chmod +x classic-cars-ai
+    ./classic-cars-ai
+    ```
+    * **Windows:** kliknij dwukrotnie plik `classic-cars-ai`
+
+### 2. Wersja źródłowa (przy użyciu `uv`)
 ```bash
 uv sync
 uv run python -m classic_cars_ai.main
+```
+
+### 3. Wersja źródłowa (przy użyciu `pip` i `requirements.txt`)
+```bash
+python -m venv .venv
+#Linux: source .venv/bin/activate
+#Windows: .venv\Scripts\Activate.ps1
+
+pip install -r requirements.txt
+PYTHONPATH=src python -m classic_cars_ai.main
+```
