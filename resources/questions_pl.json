@@ -1,21 +1,145 @@
 {
-    "Q_CEL_ZAKUPU": {
-        "text": "Dlaczego właściwie chcesz kupić klasyczny samochód?",
-        "type": "single",
-        "options": {
-            "nuda-niezawodnosci": "Niezawodność i wygoda współczesnych aut mnie nudzą",
-            "manifest": "Chyba chcę coś tym komuś udowodnić",
-            "brak-duszy": "Nowe samochody po prostu nie mają duszy"
-        }
-    },
-
-    "Q_OPONY": {
-        "text": "Czego oczekujesz od opon? (możesz zaznaczyć kilka cech)",
-        "type": "multiple",
-        "options": {
-        "halas-dym": "Ma być dużo hałasu i dymu spod kół",
-        "szacunek-osiedla": "Dozgonnego szacunku na osiedlu przyczep kempingowych",
-        "olej-smazalniczy": "Chcę móc jeździć na zużytym oleju ze smażalni"
-        }
+  "Q_CEL_ZAKUPU": {
+    "text": "Dlaczego właściwie chcesz kupić klasyczny samochód?",
+    "type": "single",
+    "options": {
+      "nuda-niezawodnosci": "Niezawodność i wygoda współczesnych aut mnie nudzą",
+      "manifest": "Chcę wyrazić swoją osobowość i wyróżnić się na drodze",
+      "styl": "Chodzi mi przede wszystkim o ponadczasowy styl i design",
+      "brak-duszy": "Współczesne samochody po prostu nie mają duszy"
     }
+  },
+  "Q_DLACZEGO_NUDA": {
+    "text": "A czego dokładnie brakuje Ci we współczesnych, bezawaryjnych autach?",
+    "type": "single",
+    "options": {
+      "jak-dzialaja": "Chcę rozumieć mechanikę i potrafić samemu wszystko naprawić",
+      "przygody-na-poboczu": "Lubię dreszczyk emocji i nieprzewidywalność starej motoryzacji",
+      "oszczedny-budzet": "Szukam prostego, taniego w utrzymaniu klasyka przyjaznego dla portfela"
+    }
+  },
+  "Q_CZY_PROSTE": {
+    "text": "Jak bardzo surowej i archaicznej konstrukcji szukasz?",
+    "type": "single",
+    "options": {
+      "bardziej-archaiczne": "Maksymalnie archaicznej — z samych początków motoryzacji",
+      "nie-az-tak-archaiczne": "Przedwojennej, ale już z klasyczną skrzynią biegów i pedałami",
+      "tak-proste": "Powojennej klasyki, która jest genialna w swojej prostocie"
+    }
+  },
+  "Q_PROSTE_PREFERENCJE": {
+    "text": "Jakie cechy prostego klasyka są Ci najbliższe? (możesz zaznaczyć kilka)",
+    "type": "multiple",
+    "options": {
+      "francuski-minimalizm": "Francuski minimalizm i niezwykle miękkie zawieszenie",
+      "militarny-charakter": "Surowy, terenowy rodowód i napęd 4x4",
+      "japonska-prostota": "Lekki, oszczędny i niezawodny japoński kompakt"
+    }
+  },
+  "Q_CZY_SZYBKIE_AWARYJNE": {
+    "text": "Czy mimo kapryśnej natury samochód powinien być wyraźnie sportowy i szybki?",
+    "type": "single",
+    "options": {
+      "szybkie-i-sliczne": "Tak, ma być szybki i zjawiskowo piękny",
+      "tylko-szybkie-lekkie": "Wystarczy, że będzie lekki jak piórko i niezwykle zwinny"
+    }
+  },
+  "Q_PORTFEL_OSZCZEDNOSC": {
+    "text": "Która szkoła taniej i prostej motoryzacji przemawia do Ciebie bardziej?",
+    "type": "single",
+    "options": {
+      "amerykanski-kompakt-ford": "Klasyczny, łatwy w serwisie amerykański kompakt Forda",
+      "amerykanski-kompakt-plymouth": "Pancerny, niemal niezniszczalny kompakt ze stajni Plymoutha"
+    }
+  },
+  "Q_JAKI_MANIFEST": {
+    "text": "Jaki dokładnie komunikat chcesz wysłać światu swoim samochodem?",
+    "type": "single",
+    "options": {
+      "statek-matka-paryz": "Kocham futurystyczną francuską awangardę",
+      "bogaty-hipis": "Cenię swobodę, podróże i luźny klimat dawnych lat",
+      "alternatywna-przyszlosc": "Fascynuje mnie retro-futuryzm i aerodynamika z innej epoki",
+      "powazne-prowadzenie": "Traktuję prowadzenie poważnie i cenię czystą precyzję jazdy",
+      "dwa-bagazniki": "Prowadzę wyłącznie pojazdy z dwoma osobnymi bagażnikami",
+      "wielka-subkultura": "Chcę być częścią wielkiej, rozpoznawalnej społeczności fanów"
+    }
+  },
+  "Q_POWAZNE_PROWADZENIE_CECHY": {
+    "text": "Czego wymagasz od auta dla wymagającego kierowcy? (możesz zaznaczyć kilka)",
+    "type": "multiple",
+    "options": {
+      "silnik-z-tylu": "Silnika za tylną osią i wyścigowego rodowodu",
+      "ikona-sportu": "Statusu absolutnej ikony samochodów sportowych",
+      "klasyczny-sedan": "Klasycznego nadwozia z tylnym napędem i świetnym wyważeniem",
+      "codzienna-uzytecznosc": "Praktycznego wnętrza pozwalającego jeździć również na co dzień"
+    }
+  },
+  "Q_CZY_SZYBSZY_DWA_BAGAZNIKI": {
+    "text": "A może coś bardziej sportowego z dwoma bagażnikami?",
+    "type": "single",
+    "options": {
+      "nie-wystarczy-vw": "Nie, w zupełności wystarczy klasyczny, praktyczny Volkswagen",
+      "tak-sportowy-targa": "Tak, wolę auto z centralnym silnikiem i dachem targa"
+    }
+  },
+  "Q_SUBKULTURA_CECHY": {
+    "text": "Do której motoryzacyjnej społeczności chcesz dołączyć? (możesz zaznaczyć kilka)",
+    "type": "multiple",
+    "options": {
+      "legenda-garbusa": "Największa i najbardziej rozpoznawalna subkultura na świecie",
+      "japonska-legenda-z": "Kultowe japońskie sportowe coupe z długą maską",
+      "szwedzka-cegla": "Miłośnicy niezniszczalnych, kanciastych szwedzkich klasyków"
+    }
+  },
+  "Q_RODZAJ_STYLU": {
+    "text": "Jaki dokładnie rodzaj stylu i estetyki interesuje Cię najbardziej?",
+    "type": "single",
+    "options": {
+      "luksusowa-limuzyna": "Majestatyczny luksus rodem z dyplomatycznej kolumny",
+      "chrom-i-lata-50": "Chrom, dwukolorowe nadwozie i klimat amerykańskich lat 50.",
+      "wolne-wygladajace-na-szybkie": "Klasyki wyglądające na bardzo szybkie, choć stworzone do spokojnej jazdy",
+      "godne-muzeum": "Awangardowa rzeźba aerodynamiczna godna muzeum sztuki"
+    }
+  },
+  "Q_WOLNE_ALE_SZYBKIE_CECHY": {
+    "text": "Jaki klimat ma mieć to stylowe coupe? (możesz zaznaczyć kilka)",
+    "type": "multiple",
+    "options": {
+      "niemiecki-mini-corvette": "Niemiecka sylwetka przypominająca miniaturową Corvette",
+      "wlosko-niemiecki-klasyk": "Włoska linia nadwozia połączona z prostą techniką Garbusa"
+    }
+  },
+  "Q_CO_OZNACZA_DUSZA": {
+    "text": "Co dokładnie oznacza dla Ciebie „dusza” w klasycznym samochodzie?",
+    "type": "single",
+    "options": {
+      "prawdziwa-predkosc": "Prawdziwą prędkość, moc i sportową adrenalinę",
+      "szybko-i-tanio": "Lekkość, zwinność i radość z jazdy bez rujnowania budżetu",
+      "nowatorska-technika": "Inżynieryjną odwagę i nietypowe rozwiązania techniczne",
+      "gwiazda-filmowa": "Status kultowej gwiazdy kina o niepowtarzalnej sylwetce"
+    }
+  },
+  "Q_SPORT_CHARAKTER": {
+    "text": "Który rodzaj sportowych emocji przemawia do Ciebie bardziej?",
+    "type": "single",
+    "options": {
+      "brytyjska-elegancja-v12": "Ponadczasowa brytyjska elegancja i długa maska",
+      "wloskie-v12-lat-80": "Egzotyczny włoski supersamochód z bocznymi wlotami powietrza"
+    }
+  },
+  "Q_SZYBKO_I_TANIO_CECHY": {
+    "text": "Co najbardziej kręci Cię w lekkich i zwinnych autach? (możesz zaznaczyć kilka)",
+    "type": "multiple",
+    "options": {
+      "niemiecki-hot-hatch": "Niemiecki pionier klasy hot-hatch z kultową kratką na fotelach",
+      "brytyjski-gokart": "Brytyjska legenda prowadząca się jak gokart"
+    }
+  },
+  "Q_JAKA_INNOWACJA": {
+    "text": "Jakie nietypowe rozwiązanie techniczne fascynuje Cię najbardziej?",
+    "type": "single",
+    "options": {
+      "wirujace-trojkaty-wankel": "Zamiast tradycyjnych tłoków — wirujący silnik Wankla"
+    }
+  }
 }
