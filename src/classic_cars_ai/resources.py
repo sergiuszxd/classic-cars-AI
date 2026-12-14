@@ -3,8 +3,8 @@ from pathlib import Path
 from typing import Any
 
 class ResourceManager:
-    def __init__(self, res_dir: Path, lang: str) -> None:
-        self.res_path = res_dir
+    def __init__(self, resources_dir: Path, lang: str) -> None:
+        self.res_path = resources_dir
         self.lan = lang
 
         self.ui: dict[str, str] = self._load_json(f"ui_{lang}.json")
