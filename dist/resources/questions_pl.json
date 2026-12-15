@@ -4,142 +4,331 @@
     "type": "single",
     "options": {
       "nuda-niezawodnosci": "Niezawodność i wygoda współczesnych aut mnie nudzą",
-      "manifest": "Chcę wyrazić swoją osobowość i wyróżnić się na drodze",
-      "styl": "Chodzi mi przede wszystkim o ponadczasowy styl i design",
-      "brak-duszy": "Współczesne samochody po prostu nie mają duszy"
+      "manifest": "Chyba chcę coś tym komuś udowodnić (zrobić deklarację)",
+      "styl": "Chodzi mi przede wszystkim o wyjątkowy styl",
+      "brak-duszy": "Nowe samochody po prostu nie mają duszy"
     }
   },
   "Q_DLACZEGO_NUDA": {
-    "text": "A czego dokładnie brakuje Ci we współczesnych, bezawaryjnych autach?",
+    "text": "Taaak? A dlaczego właściwie nudzi Cię niezawodność?",
     "type": "single",
     "options": {
-      "jak-dzialaja": "Chcę rozumieć mechanikę i potrafić samemu wszystko naprawić",
-      "przygody-na-poboczu": "Lubię dreszczyk emocji i nieprzewidywalność starej motoryzacji",
-      "oszczedny-budzet": "Szukam prostego, taniego w utrzymaniu klasyka przyjaznego dla portfela"
+      "jak-dzialaja": "Chcę po prostu zrozumieć, jak działają samochody",
+      "lawety-i-pobocza": "Erotycznie pociągają mnie lawety i pobocza autostrad",
+      "portfel-na-lancuchu": "Mój portfel jest na krótkim łańcuchu"
     }
   },
   "Q_CZY_PROSTE": {
-    "text": "Jak bardzo surowej i archaicznej konstrukcji szukasz?",
+    "text": "Czyli szukasz czegoś naprawdę prostego w budowie?",
     "type": "single",
     "options": {
-      "bardziej-archaiczne": "Maksymalnie archaicznej — z samych początków motoryzacji",
-      "nie-az-tak-archaiczne": "Przedwojennej, ale już z klasyczną skrzynią biegów i pedałami",
-      "tak-proste": "Powojennej klasyki, która jest genialna w swojej prostocie"
+      "tak-proste": "Brzmi świetnie — maksimum prostoty",
+      "bardziej-archaiczne": "Chcę czegoś jeszcze bardziej archaicznego",
+      "nie-az-tak-archaiczne": "Może jednak nie aż tak archaicznego"
     }
   },
   "Q_PROSTE_PREFERENCJE": {
     "text": "Jakie cechy prostego klasyka są Ci najbliższe? (możesz zaznaczyć kilka)",
     "type": "multiple",
     "options": {
-      "francuski-minimalizm": "Francuski minimalizm i niezwykle miękkie zawieszenie",
-      "militarny-charakter": "Surowy, terenowy rodowód i napęd 4x4",
-      "japonska-prostota": "Lekki, oszczędny i niezawodny japoński kompakt"
+      "francuski-minimalizm": "Francuski minimalizm i miękkie zawieszenie na pola",
+      "militarny-charakter": "Surowy, militarny rodowód i napęd 4x4",
+      "otwarte-nadwozie": "Otwarte, plażowo-użytkowe nadwozie bez zbędnych wygód",
+      "japonska-prostota": "Lekki, oszczędny i nieskomplikowany japoński kompakt"
     }
   },
   "Q_CZY_SZYBKIE_AWARYJNE": {
-    "text": "Czy mimo kapryśnej natury samochód powinien być wyraźnie sportowy i szybki?",
+    "text": "W porządku. Czy mimo kapryśnej natury ma być całkiem szybki?",
     "type": "single",
     "options": {
-      "szybkie-i-sliczne": "Tak, ma być szybki i zjawiskowo piękny",
-      "tylko-szybkie-lekkie": "Wystarczy, że będzie lekki jak piórko i niezwykle zwinny"
+      "szybkie-i-sliczne": "Tak, i do tego ma być zjawiskowo piękny",
+      "tylko-szybkie-lekkie": "Wystarczy, że będzie lekki, szybki i zwinny"
     }
   },
   "Q_PORTFEL_OSZCZEDNOSC": {
-    "text": "Która szkoła taniej i prostej motoryzacji przemawia do Ciebie bardziej?",
+    "text": "Nie chodzi o styl — po prostu masz dość tracenia pieniędzy na auta?",
     "type": "single",
     "options": {
-      "amerykanski-kompakt-ford": "Klasyczny, łatwy w serwisie amerykański kompakt Forda",
-      "amerykanski-kompakt-plymouth": "Pancerny, niemal niezniszczalny kompakt ze stajni Plymoutha"
+      "amerykanski-kompakt-ford": "Tak, szukam taniego w utrzymaniu klasycznego Forda",
+      "amerykanski-kompakt-plymouth": "Tak, wolę pancernego klasyka ze stajni Chryslera/Plymoutha",
+      "maksymalna-nisza": "Chcę czegoś jeszcze bardziej niszowego i oszczędnego"
     }
   },
   "Q_JAKI_MANIFEST": {
-    "text": "Jaki dokładnie komunikat chcesz wysłać światu swoim samochodem?",
+    "text": "Świetnie. Jaki dokładnie komunikat chcesz wysłać światu?",
     "type": "single",
     "options": {
-      "statek-matka-paryz": "Kocham futurystyczną francuską awangardę",
-      "bogaty-hipis": "Cenię swobodę, podróże i luźny klimat dawnych lat",
-      "alternatywna-przyszlosc": "Fascynuje mnie retro-futuryzm i aerodynamika z innej epoki",
-      "powazne-prowadzenie": "Traktuję prowadzenie poważnie i cenię czystą precyzję jazdy",
+      "statek-matka-paryz": "Statek-matka zostawił mnie w Paryżu",
+      "zyje-niebezpiecznie": "Żyję niebezpiecznie i mam gdzieś raporty bezpieczeństwa",
+      "amerykanski-dziwak": "Jestem dziwakiem. Amerykańskim dziwakiem.",
+      "powazne-prowadzenie": "Traktuję jazdę poważnie i mam rękawiczki na dowód",
+      "alternatywna-przyszlosc": "Jestem uchodźcą z alternatywnej przyszłości pełnej sterowców",
+      "nikt-nie-zna": "Nienawidzę, gdy ludzie wiedzą, czym jadę",
+      "motocykl-bez-rownowagi": "W sumie chciałem motocykl, ale nie utrzymuję równowagi",
+      "bogaty-hipis": "Jestem bardzo bogaty, ale lubię udawać, że wciąż jestem hipisem",
+      "diner-w-vegas": "Prowadzę bar w stylu Nowego Jorku w Las Vegas",
       "dwa-bagazniki": "Prowadzę wyłącznie pojazdy z dwoma osobnymi bagażnikami",
-      "wielka-subkultura": "Chcę być częścią wielkiej, rozpoznawalnej społeczności fanów"
+      "wielka-subkultura": "Lubię być częścią ogromnej subkultury motoryzacyjnej"
+    }
+  },
+  "Q_AMERYKANSKI_DZIWAK_TYP": {
+    "text": "Jaki rodzaj amerykańskiej ekscentryczności wolisz?",
+    "type": "single",
+    "options": {
+      "szklane-akwarium": "Szerokie, przeszklone „akwarium” na kołach",
+      "kompaktowy-buntownik": "Krótki, ścięty tył i buntowniczy charakter"
     }
   },
   "Q_POWAZNE_PROWADZENIE_CECHY": {
-    "text": "Czego wymagasz od auta dla wymagającego kierowcy? (możesz zaznaczyć kilka)",
+    "text": "Czego wymagasz od auta dla kierowcy w rękawiczkach? (możesz zaznaczyć kilka)",
     "type": "multiple",
     "options": {
-      "silnik-z-tylu": "Silnika za tylną osią i wyścigowego rodowodu",
+      "silnik-z-tylu": "Silnika umieszczonego za tylną osią i wyścigowego rodowodu",
       "ikona-sportu": "Statusu absolutnej ikony samochodów sportowych",
-      "klasyczny-sedan": "Klasycznego nadwozia z tylnym napędem i świetnym wyważeniem",
-      "codzienna-uzytecznosc": "Praktycznego wnętrza pozwalającego jeździć również na co dzień"
+      "klasyczny-sedan": "Klasycznego nadwozia z tylnym napędem i rzędową szóstką",
+      "codzienna-uzytecznosc": "Możliwości wygodnego zabrania pasażerów na co dzień"
+    }
+  },
+  "Q_NIKT_NIE_ZNA_TYP": {
+    "text": "Jak bardzo anonimowy ma być Twój samochód?",
+    "type": "single",
+    "options": {
+      "brytyjsko-japonska-limuzyna": "Brytyjsko-japońska hybryda, której nazwy nikt nie pamięta",
+      "japonskie-turbo-coupe": "Kanciaste japońskie coupe z turbo z lat 80.",
+      "totalnie-anonimowy-kompakt": "Zwykły kompakt, obok którego każdy przejdzie obojętnie"
     }
   },
   "Q_CZY_SZYBSZY_DWA_BAGAZNIKI": {
-    "text": "A może coś bardziej sportowego z dwoma bagażnikami?",
+    "text": "A może coś szybszego z dwoma bagażnikami?",
     "type": "single",
     "options": {
-      "nie-wystarczy-vw": "Nie, w zupełności wystarczy klasyczny, praktyczny Volkswagen",
-      "tak-sportowy-targa": "Tak, wolę auto z centralnym silnikiem i dachem targa"
+      "nie-wystarczy-vw": "Nie, wystarczy klasyczny Volkswagen",
+      "tak-troche-szybszy": "Tak, poproszę coś bardziej sportowego"
+    }
+  },
+  "Q_JESZCZE_SZYBSZY": {
+    "text": "Jeszcze szybszego?",
+    "type": "single",
+    "options": {
+      "nie-wystarczy-porsche": "Nie, ten poziom w zupełności wystarczy",
+      "tak-maksymalna-moc": "Tak! Chcę włoskiego designu i amerykańskiego V8"
     }
   },
   "Q_SUBKULTURA_CECHY": {
-    "text": "Do której motoryzacyjnej społeczności chcesz dołączyć? (możesz zaznaczyć kilka)",
+    "text": "Do której wielkiej subkultury chcesz dołączyć? (możesz zaznaczyć kilka)",
     "type": "multiple",
     "options": {
-      "legenda-garbusa": "Największa i najbardziej rozpoznawalna subkultura na świecie",
+      "legenda-garbusa": "Największa i najbardziej rozpoznawalna społeczność na świecie",
+      "niemiecki-klasyk-torowy": "Fani lekkich, zwinnych niemieckich klasyków z lat 70.",
+      "brytyjski-roadster": "Miłośnicy klasycznych brytyjskich roadsterów i zlotów",
       "japonska-legenda-z": "Kultowe japońskie sportowe coupe z długą maską",
-      "szwedzka-cegla": "Miłośnicy niezniszczalnych, kanciastych szwedzkich klasyków"
+      "szwedzka-cegla": "Kult niezniszczalnych, kanciastych szwedzkich kombi i sedanów"
     }
   },
   "Q_RODZAJ_STYLU": {
-    "text": "Jaki dokładnie rodzaj stylu i estetyki interesuje Cię najbardziej?",
+    "text": "W porządku, o jaki dokładnie rodzaj stylu chodzi?",
     "type": "single",
     "options": {
-      "luksusowa-limuzyna": "Majestatyczny luksus rodem z dyplomatycznej kolumny",
-      "chrom-i-lata-50": "Chrom, dwukolorowe nadwozie i klimat amerykańskich lat 50.",
-      "wolne-wygladajace-na-szybkie": "Klasyki wyglądające na bardzo szybkie, choć stworzone do spokojnej jazdy",
-      "godne-muzeum": "Awangardowa rzeźba aerodynamiczna godna muzeum sztuki"
+      "afrykanski-dyktator": "Styl afrykańskiego dyktatora",
+      "corvair-w-skali-3-4": "Lubię Corvairy, ale żyję we wszechświecie w skali 3/4",
+      "ojciec-szefa-bucka-rogersa": "Jak ojciec szefa Bucka Rogersa (kosmiczne płetwy)",
+      "chrom-i-krzykliwe-koszule": "Uwielbiam chrom i krzykliwe hawajskie koszule",
+      "wolne-wygladajace-na-szybkie": "Naprawdę wolne samochody, które wyglądają na szybkie",
+      "mosiadz-i-latarnie": "Kocham mosiądz i lampy karbidowe",
+      "godne-muzeum": "Mogę jeździć wyłącznie autami godnymi muzeum sztuki",
+      "bohater-klasy-robotniczej": "Bohater klasy robotniczej (i zimne piwo po pracy)",
+      "zgubilem-czapke": "Cholera, zgubiłem czapkę! (amerykański muscle-dwuosobowiec)"
     }
   },
   "Q_WOLNE_ALE_SZYBKIE_CECHY": {
-    "text": "Jaki klimat ma mieć to stylowe coupe? (możesz zaznaczyć kilka)",
+    "text": "Jaki klimat ma mieć to wolne auto udające sportowca? (możesz zaznaczyć kilka)",
     "type": "multiple",
     "options": {
-      "niemiecki-mini-corvette": "Niemiecka sylwetka przypominająca miniaturową Corvette",
-      "wlosko-niemiecki-klasyk": "Włoska linia nadwozia połączona z prostą techniką Garbusa"
+      "niemiecki-mini-corvette": "Niemiecka precyzja i sylwetka jak miniaturowa Corvette",
+      "wlosko-niemiecki-klasyk": "Włoskie linie nadwozia połączone z techniką Garbusa",
+      "francuski-kabriolet": "Lekki francuski kabriolet na bulwary Lazurowego Wybrzeża"
+    }
+  },
+  "Q_CZY_PACKARD": {
+    "text": "A może przedwojenny / przed-V8 luksus w stylu Packarda lub Corda?",
+    "type": "single",
+    "options": {
+      "przedwojenny-mosiadz": "Nie, zostaję przy pionierskiej motoryzacji sprzed I wojny światowej",
+      "art-deco-przedni-naped": "Tak! Chcę awangardowego art déco i chowanych reflektorów"
+    }
+  },
+  "Q_MUZEUM_TYP": {
+    "text": "Która sala muzealna przemawia do Ciebie bardziej?",
+    "type": "single",
+    "options": {
+      "kosmiczna-hydropneumatyka": "Awangardowa rzeźba aerodynamiczna z hydropneumatyką",
+      "pierwszy-supersamochod": "Narodziny współczesnego supersamochodu z silnikiem centralnym"
+    }
+  },
+  "Q_WOLE_PCHAC_CHEVY": {
+    "text": "Czy na Twojej czapce jest napisane, że wolisz pchać Chevy'ego niż jechać Fordem?",
+    "type": "single",
+    "options": {
+      "nie-zostaje-przy-fordzie": "Nie, zostaję przy klasycznym Fordzie",
+      "tak-wole-chevy": "Zgadza się, przyjacielu!"
     }
   },
   "Q_CO_OZNACZA_DUSZA": {
     "text": "Co dokładnie oznacza dla Ciebie „dusza” w klasycznym samochodzie?",
     "type": "single",
     "options": {
-      "prawdziwa-predkosc": "Prawdziwą prędkość, moc i sportową adrenalinę",
-      "szybko-i-tanio": "Lekkość, zwinność i radość z jazdy bez rujnowania budżetu",
-      "nowatorska-technika": "Inżynieryjną odwagę i nietypowe rozwiązania techniczne",
-      "gwiazda-filmowa": "Status kultowej gwiazdy kina o niepowtarzalnej sylwetce"
+      "prawdziwa-predkosc": "Prawdziwą prędkość i czystą adrenalinę",
+      "wystarczy-wrazenie": "Wystarczy samo wrażenie prędkości — udawanie też jest okej",
+      "opony-dym-i-halas": "Głównie to, czego oczekuję od tylnych opon (dym i hałas)",
+      "nowatorska-technika": "Inżynieryjną odwagę i nowatorskie rozwiązania techniczne",
+      "ekscentrycznosc-i-dziwactwa": "Dziwactwo, ekscentryczność albo wręcz czyste zło",
+      "uczciwa-praca-lub-kanapa": "Uczciwą służbę (radiowóz/taxi) albo komfort domowej kanapy",
+      "gwiazda-filmowa": "To znaczy, że samochód regularnie gra główne role w filmach",
+      "milion-mil-na-elektryce-lucasa": "Zdolność przejechania miliona mil na gaźnikach SU i elektryce Lucasa"
     }
   },
-  "Q_SPORT_CHARAKTER": {
-    "text": "Który rodzaj sportowych emocji przemawia do Ciebie bardziej?",
+  "Q_PRAWDZIWA_PREDKOSC_STYL": {
+    "text": "Jak podchodzisz do kwestii bezpieczeństwa przy dużej prędkości?",
     "type": "single",
     "options": {
-      "brytyjska-elegancja-v12": "Ponadczasowa brytyjska elegancja i długa maska",
-      "wloskie-v12-lat-80": "Egzotyczny włoski supersamochód z bocznymi wlotami powietrza"
+      "nienawidze-bezpieczenstwa-v8": "Kocham prędkość, nienawidzę bezpieczeństwa — V8 w małym aucie",
+      "mam-zyczenie-smierci": "Mam prawdziwe życzenie śmierci"
+    }
+  },
+  "Q_JAK_ZGINAC": {
+    "text": "W takim razie: jak chcesz odejść z tego świata?",
+    "type": "single",
+    "options": {
+      "przelacznik-wycieraczek": "Porażony prądem przez przełącznik wycieraczek",
+      "w-plomieniach-chwaly": "W płomieniach chwały przy akompaniamencie 12 cylindrów",
+      "auto-drzewo-amerykanskie": "Klasycznie: amerykańskie V8, samochód, drzewo",
+      "brak-talentu-urwisko": "Kończy mi się talent na górskim zakręcie i spadam z urwiska"
+    }
+  },
+  "Q_DRZEWO_AUTO": {
+    "text": "Z której dekady ma pochodzić to amerykańskie V8?",
+    "type": "single",
+    "options": {
+      "lata-80-iroc": "Lata 80. — kanciasty król bulwarów z T-topem",
+      "klasyczny-muscle-mopar": "Przełom lat 60. i 70. — czysta era muscle carów"
+    }
+  },
+  "Q_KIM_JESTES_WRAZENIE": {
+    "text": "Świetnie. Kim w takim razie jesteś?",
+    "type": "single",
+    "options": {
+      "rajdowy-duch-duke": "Kimś w rodzaju księcia, który w dodatku jeździ w rajdach",
+      "plakaty-z-dziecinstwa": "Moim celem jest prowadzenie plakatów z dziecięcego pokoju",
+      "szybko-i-tanio": "Chcę, żeby było szybko, zwinnie i tanio",
+      "czy-to-replika": "Mam dziwny fetysz — lubię, gdy ludzie pytają: „Czy to replika?”"
+    }
+  },
+  "Q_PLAKATY_CECHY": {
+    "text": "Które plakaty wisiały nad Twoim łóżkiem? (możesz zaznaczyć kilka)",
+    "type": "multiple",
+    "options": {
+      "lata-80-klin": "Futurystyczny klin z lat 80. i otwierane do góry drzwi",
+      "klasyczna-ikona-v12": "Ponadczasowa, kolekcjonerska legenda wyścigowa z lat 60."
     }
   },
   "Q_SZYBKO_I_TANIO_CECHY": {
-    "text": "Co najbardziej kręci Cię w lekkich i zwinnych autach? (możesz zaznaczyć kilka)",
+    "text": "Co najbardziej kręci Cię w tanich i żwawych autach? (możesz zaznaczyć kilka)",
     "type": "multiple",
     "options": {
-      "niemiecki-hot-hatch": "Niemiecki pionier klasy hot-hatch z kultową kratką na fotelach",
-      "brytyjski-gokart": "Brytyjska legenda prowadząca się jak gokart"
+      "niemiecki-hot-hatch": "Niemiecki pionier klasy hot-hatch",
+      "japonski-hot-hatch": "Wysokoobrotowy japoński kieszonkowy przecinak",
+      "brytyjski-gokart": "Brytyjska legenda prowadząca się jak gokart",
+      "japonski-sedan-klasyk": "Klasyczny japoński sedan z tylnym napędem do modyfikacji",
+      "amerykanski-sleeper": "Niepozorny amerykański hatchback z turbodoładowaniem"
+    }
+  },
+  "Q_REPLIKA_TYP": {
+    "text": "O jaką legendę mają Cię pytać przechodnie?",
+    "type": "single",
+    "options": {
+      "brytyjsko-amerykanski-potwor": "Lekki brytyjski roadster napakowany amerykańskim V8",
+      "niemiecki-roadster": "Niemiecki, opływowy roadster z lat 50."
+    }
+  },
+  "Q_CZEGO_OD_OPON": {
+    "text": "Czego oczekujesz od opon? (możesz zaznaczyć kilka cech)",
+    "type": "multiple",
+    "options": {
+      "halas-i-dym": "Ma być mnóstwo hałasu i gęstego dymu spod kół",
+      "szacunek-na-osiedlu": "Dozgonnego szacunku na osiedlu przyczep kempingowych",
+      "klasyczny-pony-car": "Klasycznego stylu amerykańskiego pony cara z przełomu lat 60./70.",
+      "amerykanska-ikona-z-tworzywa": "Nadwozia z włókna szklanego i muskularnych błotników"
     }
   },
   "Q_JAKA_INNOWACJA": {
-    "text": "Jakie nietypowe rozwiązanie techniczne fascynuje Cię najbardziej?",
+    "text": "Jaki rodzaj inżynieryjnego szaleństwa fascynuje Cię najbardziej?",
     "type": "single",
     "options": {
-      "wirujace-trojkaty-wankel": "Zamiast tradycyjnych tłoków — wirujący silnik Wankla"
+      "wirujace-trojkaty-wankel": "Zamiast tłoków — wirujące metalowe trójkąty (silnik Wankla)",
+      "olej-smazalniczy": "Silnik, który bez problemu spali zużyty olej ze smażalni",
+      "silnik-w-zlym-miejscu": "Silnik w złym miejscu (i chłodzony nie tym, czym trzeba)",
+      "mysleli-ze-buduja-samolot": "Konstruktorzy chyba myśleli, że budują samolot"
+    }
+  },
+  "Q_SILNIK_Z_TYLU_TYP": {
+    "text": "Którą interpretację silnika z tyłu wybierasz?",
+    "type": "single",
+    "options": {
+      "niemiecki-klasyk-4-cyl": "Klasyczna niemiecka sylwetka z czterocylindrowym bokserem",
+      "francuski-rajdowy-klasyk": "Lekkie francuskie coupe z włókna szklanego z rajdową duszą"
+    }
+  },
+  "Q_DZIWACTWA_TYP": {
+    "text": "Jakiego rodzaju osobliwość najbardziej do Ciebie pasuje?",
+    "type": "single",
+    "options": {
+      "wjechac-z-molo-do-wody": "Zdolność zjechania z molo prosto do rzeki bez tonięcia",
+      "mikrosamochod-dziwadlo": "Synonim słowa „dziwny” na trzech lub czterech małych kółkach",
+      "duchy-43-klawnow": "Dusza to duchy 43 martwych klaunów nawiedzających auto",
+      "czyste-zlo": "Samochód, który może być wcieleniem czystego zła"
+    }
+  },
+  "Q_MIKROSAMOCHOD_CECHY": {
+    "text": "Co powinno wyróżniać Twój mikrosamochód? (możesz zaznaczyć kilka)",
+    "type": "multiple",
+    "options": {
+      "drzwi-z-przodu": "Drzwi otwierane do przodu razem z kierownicą",
+      "kokpit-mysliwca": "Owiewka jak w myśliwcu i miejsca w układzie tandem",
+      "japonski-maluch": "Japoński pionier klasy kei-car z dwusuwowym silnikiem"
+    }
+  },
+  "Q_CZYSTE_ZLO_TYP": {
+    "text": "Które oblicze motoryzacyjnego zła wolisz?",
+    "type": "single",
+    "options": {
+      "opetany-klasyk-lat-50": "Opętany, czerwono-biały krążownik z lat 50. rodem z powieści Kinga",
+      "czarny-turbopotwor-lat-80": "Czarny jak smoła, turbodoładowany potwór z lat 80."
+    }
+  },
+  "Q_PRACA_LUB_KANAPA": {
+    "text": "Wolisz auto po ciężkiej służbie czy pływającą kanapę?",
+    "type": "single",
+    "options": {
+      "glina-lub-taksowka": "Samochód miał uczciwą pracę — jak gliniarz albo taksówkarz",
+      "jazda-jak-na-kanapie": "Jazda nim przypomina siedzenie na domowej kanapie"
+    }
+  },
+  "Q_SLUZBOWY_TYP": {
+    "text": "W jakich barwach służbowych widzisz siebie najlepiej?",
+    "type": "single",
+    "options": {
+      "ford-radiowoz": "Klasyczny amerykański radiowóz i żółta taksówka z logo Forda",
+      "mopar-radiowoz": "Potężny krążownik Chryslera/Dodge'a z filmowych pościgów",
+      "chevy-radiowoz": "Niezniszczalny krążownik Chevroleta"
+    }
+  },
+  "Q_KANAPA_TYP": {
+    "text": "Jaka ma być ta Twoja kanapa na kołach?",
+    "type": "single",
+    "options": {
+      "klasyczny-krazownik-rwd": "Ogromna, tradycyjna amerykańska limuzyna z tylnym napędem",
+      "wielka-szybka-kanapa-fwd": "Wielka, szybka kanapa z przednim napędem",
+      "niemiecki-z-mylacymi-pedalami": "Klasyczny niemiecki komfort z odrobiną zamieszania przy pedałach"
     }
   }
 }

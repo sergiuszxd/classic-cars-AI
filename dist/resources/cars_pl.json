@@ -1,23 +1,28 @@
 {
   "ford-model-t": {
     "name": "Ford Model T (1908–1927)",
-    "tagline": "Samochód, który zmotoryzował świat — i wymaga zupełnie innej obsługi pedałów.",
-    "description": "Absolutny fundament historii motoryzacji. Brak klasycznej skrzyni biegów i prosta budowa sprawiają, że każda przejażdżka jest żywą lekcją mechaniki."
+    "tagline": "Samochód, który zmotoryzował świat — i wymaga trzech nóg do obsługi pedałów.",
+    "description": "Absolutny fundament motoryzacji. Brak klasycznej skrzyni biegów, brak pompy wody i obsługa wymagająca znajomości mechaniki sprawiają, że każda przejażdżka jest lekcją historii."
   },
   "ford-model-a": {
     "name": "Ford Model A (1927–1931)",
-    "tagline": "Ucywilizowany następca Modelu T z klasycznym układem pedałów.",
-    "description": "Wciąż niezwykle prosty i łatwy w naprawie podstawowymi narzędziami, ale oferuje już konwencjonalną skrzynię biegów i odrobinę przedwojennej elegancji."
+    "tagline": "Ucywilizowany następca Modelu T z normalnym układem pedałów.",
+    "description": "Wciąż niezwykle prosty i łatwy w naprawie młotkiem oraz kluczem nastawnym, ale oferuje już konwencjonalną skrzynię biegów, wyższą prędkość i odrobinę przedwojennej elegancji."
   },
   "citroen-2cv": {
     "name": "Citroën 2CV (1948–1990)",
-    "tagline": "Parasol na czterech kołach zaprojektowany do jazdy po bezdrożach.",
-    "description": "Arcydzieło francuskiego minimalizmu. Chłodzony powietrzem dwucylindrowy bokser, bardzo miękkie zawieszenie i konstrukcja, którą naprawisz przy drodze śrubokrętem."
+    "tagline": "Parasol na czterech kołach zaprojektowany do przewozu kosza jajek przez zaorane pole.",
+    "description": "Arcydzieło francuskiego minimalizmu. Chłodzony powietrzem dwucylindrowy bokser, absurdalnie miękkie zawieszenie i konstrukcja, którą naprawisz przy drodze za pomocą śrubokręta."
+  },
+  "vw-thing": {
+    "name": "Volkswagen Type 181 „Thing” (1968–1983)",
+    "tagline": "Kanciasta terenówka o aerodynamice cegły i składanej przedniej szybie.",
+    "description": "Wyrosły z wojskowego Kübelwagena pojazd, który nie udaje luksusu. Brak stałego dachu, wyjmowane drzwi i prosta mechanika Garbusa czynią go idealnym na lato."
   },
   "willys-jeep": {
     "name": "Willys MB / Jeep CJ (1941–1986)",
-    "tagline": "Czysta funkcja, surowy charakter i legendarna dzielność terenowa.",
-    "description": "Samochód, który stworzył klasę aut terenowych. Prosty do bólu, pozbawiony zbędnych wygód i gotowy wjechać wszędzie tam, gdzie kończy się asfalt."
+    "tagline": "Czysta funkcja, zero zbędnych blach i legendarna dzielność terenowa.",
+    "description": "Samochód, który wygrał wojnę, a potem stworzył klasę aut terenowych. Prosty do bólu, surowy i gotowy wjechać wszędzie tam, gdzie kończy się asfalt."
   },
   "honda-civic": {
     "name": "Honda Civic I / II generacji (1972–1983)",
@@ -26,127 +31,397 @@
   },
   "alfa-romeo-giulia-super": {
     "name": "Alfa Romeo Giulia Super (1962–1978)",
-    "tagline": "Włoski temperament z dwoma wałkami rozrządu i wyścigowym zacięciem.",
-    "description": "Zjawiskowo proporcjonalny sedan, który prowadzi się lepiej niż większość aut sportowych swojej epoki. Wymaga regularnej opieki mechanika, ale odwdzięcza się wspaniałą jazdą."
+    "tagline": "Włoska aria operowa z dwoma wałkami rozrządu i zadziornym charakterem.",
+    "description": "Zjawiskowo proporcjonalny sedan, który prowadzi się lepiej niż większość aut sportowych swojej epoki. Wymaga czułej opieki mechanika, ale odwdzięcza się czystą radością z jazdy."
   },
   "lotus-elan": {
     "name": "Lotus Elan (1962–1973)",
     "tagline": "„Uprość i dodaj lekkości” w najczystszej brytyjskiej postaci.",
-    "description": "Ważący niespełna 700 kg roadster z nadwoziem z włókna szklanego, będący wzorem prowadzenia nawet dla twórców Mazdy MX-5."
+    "description": "Ważący niespełna 700 kg roadster z nadwoziem z włókna szklanego, będący wzorem prowadzenia nawet dla twórców Mazdy MX-5. Brytyjska elektryka dba o to, byś nigdy się nie nudził."
   },
   "ford-falcon": {
     "name": "Ford Falcon (1960–1970)",
     "tagline": "Prosty, lekki i tani w utrzymaniu amerykański kompakt.",
-    "description": "Mechaniczna baza dla pierwszego Mustanga. Zero zbędnych udziwnień, duża dostępność tanich części i konstrukcja przyjazna dla domowego budżetu."
+    "description": "Mechaniczny dawca organów dla pierwszego Mustanga. Zero zbędnych udziwnień, ogromna dostępność tanich części i konstrukcja przyjazna dla domowego budżetu."
   },
   "plymouth-valiant": {
     "name": "Plymouth Valiant (1960–1976)",
-    "tagline": "Pancerny silnik Slant-Six słynący z legendarnej trwałości.",
-    "description": "Klasyczny amerykański kompakt dla tych, którzy chcą cieszyć się jazdą bez nadmiernego obciążania portfela."
+    "tagline": "Pancerny silnik Slant-Six, którego nie da się zajechać.",
+    "description": "Słynący z legendarnej trwałości rzędowej szóstki Valiant to klasyk dla tych, którzy chcą jeździć bez stresu o portfel."
   },
-  "citroen-sm": {
-    "name": "Citroën SM (1970–1975)",
-    "tagline": "Francuska awangarda hydropneumatyczna z silnikiem V6 Maserati.",
-    "description": "Futurystyczny krążownik z zakrytymi reflektorami i zawieszeniem, które sprawia, że samochód niemal płynie nad nawierzchnią."
+  "rambler-american": {
+    "name": "AMC / Rambler American (1958–1969)",
+    "tagline": "Maksymalna oszczędność i zdrowy rozsądek z Kenoshy w stanie Wisconsin.",
+    "description": "Niszowy, niedoceniany kompakt z niezależnego koncernu AMC. Tani w zakupie, prosty w obsłudze i całkowicie odporny na snobizm."
   },
-  "vw-type-2-microbus": {
-    "name": "Volkswagen Type 2 „Ogórek” / Bus (1950–1979)",
-    "tagline": "Ikona wolności, dalekich podróży i beztroskiego stylu.",
-    "description": "Nie śpieszy się donikąd, ale wszędzie wzbudza sympatię. Ponadczasowy symbol swobody i klasycznych wypraw."
+  "volvo-p1800": {
+    "name": "Volvo P1800 (1961–1973)",
+    "tagline": "Szwedzki styl Świętego i rekordzista przebiegu ponad 3 milionów mil.",
+    "description": "Wygląda jak włoskie gran turismo, ale pod maską kryje pancerny szwedzki silnik B18/B20, który w połączeniu z odrobiną cierpliwości do gaźników jest praktycznie wieczny."
+  },
+  "lotus-7": {
+    "name": "Lotus Seven / Caterham 7 (od 1957)",
+    "tagline": "Motocykl na czterech kołach dla tych, którzy wolą nie przewracać się na postoju.",
+    "description": "Rama rurowa, aluminiowe poszycie, brak dachu i stosunek mocy do masy zawstydzający supersamochody. Czyste, niesfiltrowane doznania z jazdy."
+  },
+  "nash-metropolitan": {
+    "name": "Nash Metropolitan (1953–1961)",
+    "tagline": "Uroczy, dwukolorowy maluch wyglądający jak uciekinier z cyrku.",
+    "description": "Amerykański pomysł na mikrosamochód zbudowany na brytyjskich podzespołach Austina. Wzbudza uśmiech wszędzie, gdzie się pojawi, choć ma w sobie coś niepokojąco kreskówkowego."
+  },
+  "plymouth-fury": {
+    "name": "Plymouth Fury (1957–1958)",
+    "tagline": "Wielkie płetwy, chrom i mroczna sława filmowej „Christine”.",
+    "description": "Jeden z najbardziej dramatycznych projektów ery Forward Look. Hipnotyzujący krążownik z końca lat 50., który wygląda, jakby miał własną, złowrogą osobowość."
+  },
+  "buick-gnx": {
+    "name": "Buick GNX / Grand National (1987)",
+    "tagline": "Czarny jak smoła, turbodoładowany pogromca supersamochodów z lat 80.",
+    "description": "Złowrogi kanciasty sedan z doładowanym V6, który w 1987 roku zawstydzał na ćwierć mili Ferrari i Corvette. Wygląda jak auto samego Dartha Vadera."
+  },
+  "delorean-dmc-12": {
+    "name": "DeLorean DMC-12 (1981–1983)",
+    "tagline": "Szczotkowana stal nierdzewna, drzwi skrzydłowe i bilet powrotny do przyszłości.",
+    "description": "Ikona popkultury zaprojektowana przez Giugiaro. Nie jest demonem prędkości, ale żaden inny samochód nie przyciąga tylu spojrzeń i cytatów filmowych."
+  },
+  "sterling-825": {
+    "name": "Sterling 825 / 827 (1987–1991)",
+    "tagline": "Brytyjski Rover z japońskim sercem Hondy, o którym zapomniał cały świat.",
+    "description": "Idealny wybór dla absolutnego indywidualisty: eleganckie wnętrze z drewnem i skórą oraz niemal zerowa rozpoznawalność na ulicy."
+  },
+  "mitsubishi-starion": {
+    "name": "Mitsubishi Starion (1982–1989)",
+    "tagline": "Poszerzane błotniki z lat 80. i japońskie turbo dla wtajemniczonych.",
+    "description": "Agresywne, kanciaste coupe z tylnym napędem, które wciąż pozostaje w cieniu bardziej znanych rywali, oferując świetny klimat epoki."
+  },
+  "isuzu-i-mark": {
+    "name": "Isuzu I-Mark (1981–1989)",
+    "tagline": "Szczyt motoryzacyjnej konspiracji — nikt nie zgadnie, czym przyjechałeś.",
+    "description": "Niezwykle rzadki dziś kompakt, który pozwala wtopić się w tłum do tego stopnia, że nawet fani motoryzacji muszą podejść i przeczytać emblemat."
   },
   "tatra-t87": {
     "name": "Tatra T87 (1936–1950)",
     "tagline": "Aerodynamiczna płetwa grzbietowa i chłodzone powietrzem V8 z tyłu.",
-    "description": "Czechosłowackie arcydzieło inżynierii wyprzedzające swoją epokę o dekady, wyglądające jak pojazd z powieści retro-futurystycznej."
+    "description": "Czechosłowackie arcydzieło inżynierii wyprzedzające swoją epokę o dekady. Wygląda jak statek kosmiczny z powieści retro-futurystycznej."
+  },
+  "bmw-e30": {
+    "name": "BMW serii 3 (E30, 1982–1994)",
+    "tagline": "Złoty standard wyważenia, komunikatywności i klasycznego prowadzenia.",
+    "description": "Lekkie nadwozie, świetna widoczność, tylny napęd i kultowe rzędowe silniki. Samochód stworzony dla kierowców, którzy kochają każdy zakręt."
   },
   "porsche-911": {
     "name": "Porsche 911 (chłodzone powietrzem, 1964–1989)",
     "tagline": "Nieśmiertelna sylwetka, bokser za tylną osią i czysta precyzja.",
-    "description": "Wzór samochodu sportowego do jazdy na co dzień i na tor. Daje jedyne w swoim rodzaju wyczucie drogi i komunikatywność układu kierowniczego."
+    "description": "Wzór samochodu sportowego do jazdy na co dzień i na tor. Wymaga szacunku na zakrętach, ale daje w zamian jedyne w swoim rodzaju wyczucie drogi."
   },
-  "bmw-e30": {
-    "name": "BMW serii 3 (E30, 1982–1994)",
-    "tagline": "Złoty standard wyważenia, tylnego napędu i klasycznego prowadzenia.",
-    "description": "Lekkie nadwozie, świetna widoczność i kultowe rzędowe silniki. Samochód stworzony dla kierowców, którzy cenią każdy zakręt."
+  "amc-pacer": {
+    "name": "AMC Pacer (1975–1980)",
+    "tagline": "Najbardziej przeszklony i ekscentryczny kompakt Ameryki.",
+    "description": "Szeroki jak pełnowymiarowy krążownik, krótki i pokryty ogromnymi szybami. Bezkompromisowy manifest amerykańskiej indywidualności lat 70."
+  },
+  "amc-gremlin": {
+    "name": "AMC Gremlin (1970–1978)",
+    "tagline": "Zuchwały kompakt ze ściętym tyłem i zaskakująco dużymi silnikami.",
+    "description": "Samochód, który z dumą nosi swoją dziwaczność. Prosty, tani i pełen niepodrabianego charakteru."
+  },
+  "chevy-corvair": {
+    "name": "Chevrolet Corvair (1960–1969)",
+    "tagline": "Amerykański bokser chłodzony powietrzem z tyłu — na przekór wszystkim.",
+    "description": "Jedyny masowo produkowany amerykański samochód osobowy z silnikiem z tyłu. Świetnie wygląda, ciekawie jeździ i jest symbolem buntu wobec motoryzacyjnej sztampy."
+  },
+  "citroen-sm": {
+    "name": "Citroën SM (1970–1975)",
+    "tagline": "Francuska awangarda hydropneumatyczna z silnikiem V6 Maserati.",
+    "description": "Kosmiczny krążownik z zakrytymi przednimi reflektorami, skrętnymi światłami i zawieszeniem, które sprawia, że unosisz się nad asfaltem."
+  },
+  "vw-type-2-microbus": {
+    "name": "Volkswagen Type 2 „Ogórek” / Bus (1950–1979)",
+    "tagline": "Ikona wolności, podróży i bezkresnego luzu.",
+    "description": "Nie śpieszy się donikąd, ale wszędzie wzbudza sympatię. Dziś ceny pięknych egzemplarzy osiągają astronomiczne poziomy, idealne dla zamożnych romantyków."
+  },
+  "checker-marathon": {
+    "name": "Checker Marathon (1961–1982)",
+    "tagline": "Legendarna nowojorska taksówka zbudowana jak czołg.",
+    "description": "Ogromna przestrzeń na tylnej kanapie, pancerna rama i natychmiastowa rozpoznawalność rodem z amerykańskich filmów lat 70."
   },
   "vw-type-iii": {
     "name": "Volkswagen Type 3 (Fastback / Squareback / Notchback, 1961–1973)",
     "tagline": "Płaski silnik z tyłu dający bagażnik zarówno z przodu, jak i z tyłu.",
-    "description": "Bardziej elegancki i praktyczny brat Garbusa, wyróżniający się pomysłowym zagospodarowaniem przestrzeni."
+    "description": "Dojrzalszy, bardziej elegancki brat Garbusa. Praktyczny, sympatyczny i niezwykle pomysłowo zaprojektowany."
   },
   "porsche-914": {
     "name": "Porsche 914 (1969–1976)",
     "tagline": "Centralnie umieszczony silnik, dach targa i dwa głębokie bagażniki.",
-    "description": "Wspólny projekt VW i Porsche, który prowadzi się jak przyklejony do asfaltu dzięki idealnemu rozkładowi mas."
+    "description": "Wspólne dziecko VW i Porsche, które prowadzi się jak przyklejone do asfaltu dzięki idealnemu rozkładowi mas."
+  },
+  "de-tomaso-mangusta": {
+    "name": "De Tomaso Mangusta (1967–1971)",
+    "tagline": "Włoska rzeźba Giugiaro, skrzydlate pokrywy silnika i amerykańskie V8 Forda.",
+    "description": "Egzotyczny, brutalny i rzadki supersamochód z końca lat 60., oferujący oszałamiający wygląd i potężny moment obrotowy."
   },
   "vw-beetle": {
     "name": "Volkswagen Garbus / Beetle (1938–2003)",
     "tagline": "Najbardziej rozpoznawalny kształt i największa rodzina fanów na świecie.",
-    "description": "Wybierając Garbusa, zyskujesz dostęp do gigantycznej społeczności, niezliczonych zlotów i pełnej dostępności części."
+    "description": "Kupując Garbusa, dostajesz w pakiecie tysiące zlotów, nieskończoną dostępność części i uśmiech każdego przechodnia."
+  },
+  "bmw-2002": {
+    "name": "BMW 2002 (1968–1976)",
+    "tagline": "Samochód, który zdefiniował nowoczesnego sportowego sedana.",
+    "description": "Kompaktowy, lekki, z doskonałą widocznością i żwawym silnikiem. Jeden z najbardziej uwielbianych klasyków wśród entuzjastów jazdy."
+  },
+  "mgb": {
+    "name": "MGB (1962–1980)",
+    "tagline": "Kwintesencja przystępnego brytyjskiego roadstera.",
+    "description": "Wiatr we włosach, niska pozycja za kierownicą, chromowane zegary i ogromna społeczność właścicieli służących pomocą."
   },
   "datsun-240z": {
     "name": "Datsun 240Z (1969–1973)",
-    "tagline": "Japoński przełom z długą maską, rzędową szóstką i klasyczną linią.",
-    "description": "Lekkie, piękne i niezawodne coupe, które na zawsze zmieniło postrzeganie japońskich samochodów sportowych."
+    "tagline": "Japoński przełom z długą maską, rzędową szóstką i sylwetką E-Type'a.",
+    "description": "Lekkie, piękne i niezawodne coupe, które na zawsze zmieniło postrzeganie japońskich aut sportowych."
   },
   "volvo-240": {
     "name": "Volvo 240 (1974–1993)",
     "tagline": "Niezniszczalna szwedzka cegła o kultowym statusie.",
-    "description": "Kanciaste, bezpieczne, praktyczne i niezwykle trwałe auto z oddanym gronem miłośników na całym świecie."
+    "description": "Kanciaste, bezpieczne, praktyczne i praktycznie nieśmiertelne. Samochód, który ma oddane grono fanów na każdym kontynencie."
   },
-  "mercedes-benz-600": {
-    "name": "Mercedes-Benz 600 „Grosser” (W100, 1963–1981)",
-    "tagline": "Majestatyczna limuzyna monarchów i dyplomatów z zaawansowaną hydrauliką.",
-    "description": "Absolutny szczyt inżynierii i luksusu swoich czasów, wyposażony w słynny dwutonowy klakson i bezgłośną hydraulikę."
+  "amc-amx": {
+    "name": "AMC AMX (1968–1970)",
+    "tagline": "Krótki, dwuosobowy amerykański muscle car z potężnym V8.",
+    "description": "Skrócony Javelin bez tylnej kanapy, stworzony jako bezpośrednia odpowiedź na Corvette. Dziki, rzadki i pełen charakteru."
   },
-  "chevy-bel-air-57": {
-    "name": "Chevrolet Bel Air (1957)",
-    "tagline": "Symbol amerykańskich lat 50., chromu i dwukolorowych nadwozi.",
-    "description": "Jeden z najbardziej rozpoznawalnych klasyków w historii USA — kwintesencja stylistyki złotej ery rock'n'rolla."
+  "chevy-camaro": {
+    "name": "Chevrolet Camaro I generacji (1967–1969)",
+    "tagline": "Muskularna odpowiedź General Motors na Mustanga.",
+    "description": "Klasyczna sylwetka pony cara, szeroka gama silników V8 i niepodrabialny amerykański styl końca lat 60."
+  },
+  "ford-mustang": {
+    "name": "Ford Mustang I generacji (1964½–1973)",
+    "tagline": "Twórca klasy pony car i ikona amerykańskiej wolności.",
+    "description": "Długa maska, krótki tył i ponadczasowa linia, którą rozpoznaje absolutnie każdy."
+  },
+  "olds-toronado": {
+    "name": "Oldsmobile Toronado (1966–1970)",
+    "tagline": "Potężne V8 napędzające... przednie koła w pięciometrowym coupe.",
+    "description": "Odważny przełom inżynieryjny Ameryki lat 60. Ogromna, luksusowa i zaskakująco szybka kanapa na kołach."
+  },
+  "audi-100": {
+    "name": "Audi 100 C1 / C2 / C3 (1968–1991)",
+    "tagline": "Niemiecka elegancja, przedni napęd i aerodynamiczny przełom.",
+    "description": "Klasyczny komfortowy krążownik z Ingolstadt, łączący przestronne wnętrze z solidną niemiecką techniką."
+  },
+  "lincoln-town-car": {
+    "name": "Lincoln Town Car (1981–1989)",
+    "tagline": "Pływający salon na kołach z welurową lub skórzaną kanapą.",
+    "description": "Ostatni prawdziwy wielki amerykański krążownik z ramą i tylnym napędem. Izoluje od świata zewnętrznego lepiej niż domowy fotel."
+  },
+  "ford-crown-vic": {
+    "name": "Ford LTD Crown Victoria (1979–1991)",
+    "tagline": "Król amerykańskich radiowozów i żółtych taksówek.",
+    "description": "Rama nośna, niezniszczalne V8 i aura autorytetu, przed którym inni kierowcy odruchowo zwalniają."
+  },
+  "dodge-monaco": {
+    "name": "Dodge Monaco (1974–1978)",
+    "tagline": "Pełnowymiarowy krążownik znany z kultowego filmu „Blues Brothers”.",
+    "description": "Ogromny, kanciasty sedan Mopar stworzony do pościgów i pokonywania setek mil autostrad."
+  },
+  "chevy-caprice": {
+    "name": "Chevrolet Caprice (1977–1990)",
+    "tagline": "Kanciasty, solidny i wszechobecny klasyk amerykańskich służb.",
+    "description": "Prosty, pojemny i niezwykle trwały krążownik z silnikiem Small Block V8."
+  },
+  "fox-body-mustang": {
+    "name": "Ford Mustang Fox Body (1979–1993)",
+    "tagline": "Lekka kanciasta buda, kultowe 5.0 V8 i nieskończony potencjał do palenia gumy.",
+    "description": "Ikona amerykańskiej ulicy przełomu lat 80. i 90. Prosty, głośny i stworzony do robienia dymu."
+  },
+  "ford-mustang-mach-1": {
+    "name": "Ford Mustang Mach 1 (1969–1973)",
+    "tagline": "Agresywny fastback z wlotem powietrza na masce i rykiem V8.",
+    "description": "Kwintesencja złotej ery muscle carów — stworzony do szybkiej jazdy po prostej i zostawiania czarnych śladów na asfalcie."
+  },
+  "chevy-c3-corvette": {
+    "name": "Chevrolet Corvette C3 (1968–1982)",
+    "tagline": "Nadwozie w kształcie butelki Coca-Coli, długi przód i chowane światła.",
+    "description": "Dramatyczna stylistyka z włókna szklanego połączona z bulgotem amerykańskiego V8."
+  },
+  "mazda-rx-7": {
+    "name": "Mazda RX-7 FB / FC (1978–1991)",
+    "tagline": "Lekkie coupe z wirującym silnikiem Wankla kręcącym się bez końca.",
+    "description": "Zamiast tłoków ma wirujące trójkątne rotory, idealny rozkład mas i jedwabistą charakterystykę pracy na wysokich obrotach."
+  },
+  "mercedes-benz-300td": {
+    "name": "Mercedes-Benz 300TD (W123, 1977–1985)",
+    "tagline": "Niezniszczalny wolnossący diesel, który przepali niemal wszystko.",
+    "description": "Legenda trwałości z pięciocylindrowym dieslem OM617. Wolny przy ruszaniu, ale zdolny przejechać pół miliona kilometrów bez zająknięcia."
+  },
+  "porsche-912": {
+    "name": "Porsche 912 (1965–1969)",
+    "tagline": "Ponadczasowe nadwozie 911 z lżejszym, czterocylindrowym silnikiem z 356.",
+    "description": "Świetne wyważenie, klasyczny wygląd 911 i bardziej przystępny, zwinny charakter na krętych drogach."
+  },
+  "renault-alpine": {
+    "name": "Alpine A110 / A310 (1963–1984)",
+    "tagline": "Lekka francuska rakieta z silnikiem z tyłu i rajdową koroną.",
+    "description": "Nadwozie z kompozytów, minimalna masa i niezwykła zwinność, która przyniosła jej tytuł rajdowego mistrza świata."
+  },
+  "saab-96": {
+    "name": "Saab 96 (1960–1980)",
+    "tagline": "Kroplowy kształt z tunelu aerodynamicznego zaprojektowany przez lotników.",
+    "description": "Szwedzki indywidualizm z wolnym kołem, świetną trakcją na śniegu i rodowodem prosto z biura konstrukcyjnego samolotów."
+  },
+  "bmw-isetta": {
+    "name": "BMW Isetta (1955–1962)",
+    "tagline": "Jeżdżące jajko z jednymi drzwiami otwieranymi... z przodu.",
+    "description": "Włosko-niemiecki mikrosamochód, który zmotoryzował powojenną Europę i do dziś wywołuje sensację na każdej ulicy."
+  },
+  "messerschmitt-kabinroller": {
+    "name": "Messerschmitt KR200 „Kabinroller” (1955–1964)",
+    "tagline": "Trzykołowy skuter z owiewką myśliwca i fotelem pasażera za kierowcą.",
+    "description": "Zaprojektowany przez inżyniera lotnictwa pojazd, w którym czujesz się jak za sterami miniaturowego samolotu."
+  },
+  "subaru-360": {
+    "name": "Subaru 360 (1958–1971)",
+    "tagline": "Japońska „Biedronka” ważąca zaledwie 400 kilogramów.",
+    "description": "Uroczy pionier japońskiej klasy kei-car z dwusuwowym silnikiem z tyłu i drzwiami otwieranymi pod wiatr."
+  },
+  "amphicar": {
+    "name": "Amphicar 770 (1961–1968)",
+    "tagline": "Kabriolet wyposażony w dwie śruby napędowe pod tylnym zderzakiem.",
+    "description": "Jedyny seryjnie produkowany cywilny samochód-amfibia. Możesz nim pojechać na zakupy, a potem zjechać prosto do jeziora."
+  },
+  "cord-812": {
+    "name": "Cord 810 / 812 (1936–1937)",
+    "tagline": "Arcydzieło stylu art déco z przednim napędem i chowanymi reflektorami.",
+    "description": "Jeden z najpiękniejszych przedwojennych samochodów świata, wyprzedzający swoje czasy zarówno stylistyką, jak i techniką."
+  },
+  "lamborghini-miura": {
+    "name": "Lamborghini Miura (1966–1973)",
+    "tagline": "Pierwszy prawdziwy supersamochód z poprzecznym V12 za plecami.",
+    "description": "Zjawiskowa linia Bertone z „rzęsami” wokół reflektorów — samochód, który na zawsze zmienił definicję egzotyka."
   },
   "citroen-ds": {
     "name": "Citroën DS (1955–1975)",
-    "tagline": "Ikona designu i technologii, wyeksponowana w muzeach sztuki nowoczesnej.",
-    "description": "Hydropneumatyczne zawieszenie i futurystyczna linia nadwozia, która w 1955 roku wyprzedzała epokę o całe dekady."
+    "tagline": "Bogini designu i technologii, wyeksponowana w muzeach sztuki nowoczesnej.",
+    "description": "Hydropneumatyczne zawieszenie, wspomaganie wszystkiego i futurystyczna linia, która w 1955 roku wyglądała jak przybysz z innej planety."
+  },
+  "anything-pre-wwi": {
+    "name": "Klasyk sprzed I wojny światowej (1910–1914)",
+    "tagline": "Polerowany mosiądz, drewniane szprychy i lampy karbidowe.",
+    "description": "Pionierskie automobile z epoki Edwardiańskiej — dla miłośników ręcznego rozruchu korbą i prawdziwego rzemiosła."
   },
   "opel-gt": {
     "name": "Opel GT (1968–1973)",
-    "tagline": "„Tylko latanie jest piękniejsze” — europejska mini-Corvette.",
-    "description": "Mechanicznie obracane reflektory i zmysłowa linia coupe wyglądająca na bardzo szybką nawet podczas spokojnego rejsu bulwarem."
+    "tagline": "„Tylko latanie jest piękniejsze” — mini-Corvette z Europy.",
+    "description": "Mechanicznie obracane reflektory i zmysłowa linia coupe wyglądająca na 250 km/h, nawet gdy spokojnie toczysz się po bulwarze."
   },
   "vw-karmann-ghia": {
     "name": "Volkswagen Karmann Ghia (1955–1974)",
     "tagline": "Włoska suknia wieczorowa na niezawodnym podwoziu Garbusa.",
     "description": "Ręcznie wykańczane nadwozie studia Ghia połączone z prostotą i tanim serwisem klasycznego Volkswagena."
   },
-  "delorean-dmc-12": {
-    "name": "DeLorean DMC-12 (1981–1983)",
-    "tagline": "Szczotkowana stal nierdzewna, drzwi skrzydłowe i legenda kina.",
-    "description": "Ikona popkultury zaprojektowana przez Giorgetto Giugiaro — niepowtarzalny styl i natychmiastowa rozpoznawalność."
+  "renault-floride": {
+    "name": "Renault Floride / Caravelle (1958–1968)",
+    "tagline": "Francuski szyk z lat 60. stworzony do niespiesznych przejażdżek.",
+    "description": "Elegancki kabriolet z silnikiem z tyłu, który wygląda jak kadr z francuskiej Nowej Fali."
   },
-  "jaguar-e-type": {
-    "name": "Jaguar E-Type (1961–1975)",
-    "tagline": "Jeden z najpiękniejszych samochodów w historii motoryzacji.",
-    "description": "Nieskończenie długa maska, zmysłowe linie i rasowe osiągi brytyjskiego gran turismo lat 60."
+  "chevy-bel-air-57": {
+    "name": "Chevrolet Bel Air (1957)",
+    "tagline": "Symbol amerykańskich lat 50., rock'n'rolla, chromu i dwukolorowych lakierów.",
+    "description": "Jeden z najbardziej rozpoznawalnych klasyków w historii USA — idealny towarzysz krzykliwych koszul i przydrożnych dinerów."
   },
-  "ferrari-testarossa": {
-    "name": "Ferrari Testarossa (1984–1991)",
-    "tagline": "Charakterystyczne boczne wloty, 12 cylindrów i esencja lat 80.",
-    "description": "Szeroki, dramatyczny i natychmiast rozpoznawalny włoski supersamochód z Maranello."
+  "cadillac-eldorado-59": {
+    "name": "Cadillac Eldorado (1959)",
+    "tagline": "Najwyższe płetwy ogonowe w historii motoryzacji i podwójne tylne lampy-rakiety.",
+    "description": "Szczyt kosmicznego przepychu epoki jet-age. Ponad pięć i pół metra czystego amerykańskiego maksymalizmu."
+  },
+  "nsu-prinz": {
+    "name": "NSU Prinz 4 (1961–1973)",
+    "tagline": "Uroczy niemiecki maluch z linią nadwozia inspirowaną Chevroletem Corvairem.",
+    "description": "Kompaktowy, lekki i pełen charakteru samochód z silnikiem z tyłu, wyglądający jak miniaturowy amerykański krążownik."
+  },
+  "mercedes-benz-600": {
+    "name": "Mercedes-Benz 600 „Grosser” (W100, 1963–1981)",
+    "tagline": "Limuzyna monarchów, gwiazd rocka i dyktatorów z hydrauliką obsługującą wszystko.",
+    "description": "Absolutny szczyt inżynierii i luksusu swoich czasów, wyposażony w słynny dwutonowy klakson i bezgłośną hydraulikę."
+  },
+  "lancia-stratos": {
+    "name": "Lancia Stratos HF (1973–1975)",
+    "tagline": "Klinowata broń rajdowa z silnikiem V6 z Ferrari Dino.",
+    "description": "Pierwszy samochód zaprojektowany od zera wyłącznie po to, by wygrywać rajdy mistrzostw świata — krótki, nerwowy i genialny."
+  },
+  "lamborghini-countach": {
+    "name": "Lamborghini Countach (1974–1990)",
+    "tagline": "Definicja plakatu z dziecięcego pokoju i drzwi otwieranych do góry.",
+    "description": "Bezkompromisowy klin Gandiniego z wolnossącym V12. Trudny do zaparkowania, głośny i absolutnie hipnotyzujący."
+  },
+  "ferrari-250-gto": {
+    "name": "Ferrari 250 GTO (1962–1964)",
+    "tagline": "Święty Graal kolekcjonerów i najdroższy klasyk na świecie.",
+    "description": "Wyścigowa legenda z trzylitrowym V12 Colombo i ręcznie klepanym aluminiowym nadwoziem Scaglietti."
+  },
+  "ac-cobra": {
+    "name": "AC Cobra / Shelby Cobra (1962–1967)",
+    "tagline": "Piórkowa brytyjska karoseria i brutalne amerykańskie V8.",
+    "description": "Tak często kopiowana, że przy oryginale każdy pyta, czy to replika — aż usłyszy ryk silnika."
+  },
+  "porsche-356-speedster": {
+    "name": "Porsche 356 Speedster (1954–1958)",
+    "tagline": "Niska przednia szyba, obłe linie i czysta kalifornijska elegancja lat 50.",
+    "description": "Lekki, zwinny protoplasta wszystkich sportowych Porsche, którego sylwetka stała się ikoną klasycznego stylu."
+  },
+  "dodge-omni-glh": {
+    "name": "Dodge Omni GLH („Goes Like Hell”, 1984–1986)",
+    "tagline": "Niepozorny kanciasty hatchback dopracowany przez samego Carrolla Shelby'ego.",
+    "description": "Prawdziwy wilk w owczej skórze z lat 80. — wygląda jak zwykłe auto na zakupy, ale przyspiesza jak ówczesne samochody sportowe."
+  },
+  "datsun-510": {
+    "name": "Datsun 510 (1968–1973)",
+    "tagline": "„BMW 2002 dla ubogich” z niezależnym zawieszeniem i ogromną duszą.",
+    "description": "Lekki, kanciasty japoński sedan z tylnym napędem, który zdominował wyścigi Trans-Am w klasie do 2.5 litra."
+  },
+  "mini-cooper": {
+    "name": "Classic Mini Cooper (1961–1989)",
+    "tagline": "Prowadzi się jak gokart i mieści się wszędzie.",
+    "description": "Genialna konstrukcja Aleca Issigonisa z kołami w samych rogach nadwozia i legendarną historią zwycięstw w Rajdzie Monte Carlo."
   },
   "vw-golf-gti-mk1": {
     "name": "Volkswagen Golf GTI Mk1 (1976–1983)",
     "tagline": "Twórca klasy hot-hatch, piłeczka golfowa na lewarku i kratka na fotelach.",
-    "description": "Lekki, zwarty i perfekcyjnie zestrojony przednionapędowy klasyk, który udowodnił, że kompakt daje ogromną radość z jazdy."
+    "description": "Lekki, zwarty i perfekcyjnie zestrojony przednionapędowy klasyk, który udowodnił, że rodzinny kompakt może dawać mnóstwo frajdy."
   },
-  "mini-cooper": {
-    "name": "Classic Mini Cooper (1961–1989)",
-    "tagline": "Prowadzi się jak gokart i mieści się w każdym zakręcie.",
-    "description": "Genialna konstrukcja Aleca Issigonisa z kołami w samych rogach nadwozia i legendarną historią zwycięstw w Rajdzie Monte Carlo."
+  "honda-crx": {
+    "name": "Honda CRX I / II generacji (1983–1991)",
+    "tagline": "Niska pozycja za kierownicą, piórkowa masa i wysokoobrotowy silnik.",
+    "description": "Japoński kieszonkowy sportowiec, który nawet przy przepisowych prędkościach daje wrażenie jazdy wyścigówką."
   },
-  "mazda-rx-7": {
-    "name": "Mazda RX-7 FB / FC (1978–1991)",
-    "tagline": "Lekkie coupe z wirującym silnikiem Wankla kręcącym się wysoko.",
-    "description": "Zamiast tłoków ma wirujące trójkątne rotory, świetny rozkład mas i jedwabistą pracę na wysokich obrotach."
+  "camaro-iroc-z": {
+    "name": "Chevrolet Camaro IROC-Z (1985–1990)",
+    "tagline": "Kanciasta ikona lat 80. z wyścigowym pakietem zawieszenia i V8.",
+    "description": "Ostry jak brzytwa przód, szerokie opony i bezkompromisowy amerykański charakter końca dekady."
+  },
+  "plymouth-road-runner": {
+    "name": "Plymouth Road Runner (1968–1974)",
+    "tagline": "Surowy muscle car z klaksonem „Beep-Beep” i wielkim V8.",
+    "description": "Zero zbędnych luksusów, maksimum mocy za rozsądne pieniądze — stworzony wyłącznie do szybkiej jazdy."
+  },
+  "ferrari-testarossa": {
+    "name": "Ferrari Testarossa (1984–1991)",
+    "tagline": "Boczne skrzela, płaska dwunastka i esencja dekady lat 80.",
+    "description": "Szeroki, dramatyczny i natychmiast rozpoznawalny supersamochód z Maranello."
+  },
+  "jaguar-e-type": {
+    "name": "Jaguar E-Type (1961–1975)",
+    "tagline": "Najpiękniejszy samochód świata według samego Enzo Ferrariego.",
+    "description": "Nieskończenie długa maska, zmysłowe przetłoczenia i brytyjska kapryśność instalacji elektrycznej w jednym pakiecie."
+  },
+  "sunbeam-tiger": {
+    "name": "Sunbeam Tiger (1964–1967)",
+    "tagline": "Mały brytyjski roadster z wciśniętym pod maskę V8 Forda.",
+    "description": "Mniejszy brat Cobry stworzony przy udziale Carrolla Shelby'ego — dziki, ciasny i uzależniający."
+  },
+  "porsche-spyder": {
+    "name": "Porsche 550 Spyder (1953–1956)",
+    "tagline": "Ultralegendarny, otwarty wyścigowy „Giant Killer” z lat 50.",
+    "description": "Niski, pozbawiony jakichkolwiek kompromisów bolid z centralnym silnikiem stworzony na górskie serpentyny i wyścigi długodystansowe."
   }
 }
