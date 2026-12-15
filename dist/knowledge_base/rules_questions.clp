@@ -43,13 +43,7 @@
    =>
    (assert (pytanie (id Q_CZY_SZYBKIE_AWARYJNE))))
 
-(defrule q-portfel-oszczednosc
-   (cecha (atrybut Q_DLACZEGO_NUDA) (wartosc portfel-na-lancuchu))
-   (not (cecha (atrybut Q_PORTFEL_OSZCZEDNOSC)))
-   (not (pytanie))
-   (not (konkluzja))
-   =>
-   (assert (pytanie (id Q_PORTFEL_OSZCZEDNOSC))))
+
 
 ;;; --- GAŁĄŹ 2: Manifest / deklaracja ---
 
@@ -76,6 +70,14 @@
    (not (konkluzja))
    =>
    (assert (pytanie (id Q_POWAZNE_PROWADZENIE_CECHY))))
+
+(defrule q-portfel-oszczednosc
+   (cecha (atrybut Q_JAKI_MANIFEST) (wartosc portfel-na-lancuchu))
+   (not (cecha (atrybut Q_PORTFEL_OSZCZEDNOSC)))
+   (not (pytanie))
+   (not (konkluzja))
+   =>
+   (assert (pytanie (id Q_PORTFEL_OSZCZEDNOSC))))
 
 (defrule q-nikt-nie-zna-typ
    (cecha (atrybut Q_JAKI_MANIFEST) (wartosc nikt-nie-zna))
@@ -151,6 +153,14 @@
    =>
    (assert (pytanie (id Q_WOLE_PCHAC_CHEVY))))
 
+(defrule q-czego-od-opon
+   (cecha (atrybut Q_CO_OZNACZA_DUSZA) (wartosc opony-dym-i-halas))
+   (not (cecha (atrybut Q_CZEGO_OD_OPON)))
+   (not (pytanie))
+   (not (konkluzja))
+   =>
+   (assert (pytanie (id Q_CZEGO_OD_OPON))))
+
 ;;; --- GAŁĄŹ 4: Brak duszy w nowych autach ---
 
 (defrule q-co-oznacza-dusza
@@ -160,86 +170,6 @@
    (not (konkluzja))
    =>
    (assert (pytanie (id Q_CO_OZNACZA_DUSZA))))
-
-(defrule q-prawdziwa-predkosc-styl
-   (cecha (atrybut Q_CO_OZNACZA_DUSZA) (wartosc prawdziwa-predkosc))
-   (not (cecha (atrybut Q_PRAWDZIWA_PREDKOSC_STYL)))
-   (not (pytanie))
-   (not (konkluzja))
-   =>
-   (assert (pytanie (id Q_PRAWDZIWA_PREDKOSC_STYL))))
-
-(defrule q-jak-zginac
-   (cecha (atrybut Q_PRAWDZIWA_PREDKOSC_STYL) (wartosc mam-zyczenie-smierci))
-   (not (cecha (atrybut Q_JAK_ZGINAC)))
-   (not (pytanie))
-   (not (konkluzja))
-   =>
-   (assert (pytanie (id Q_JAK_ZGINAC))))
-
-(defrule q-drzewo-auto
-   (cecha (atrybut Q_JAK_ZGINAC) (wartosc auto-drzewo-amerykanskie))
-   (not (cecha (atrybut Q_DRZEWO_AUTO)))
-   (not (pytanie))
-   (not (konkluzja))
-   =>
-   (assert (pytanie (id Q_DRZEWO_AUTO))))
-
-(defrule q-kim-jestes-wrazenie
-   (cecha (atrybut Q_CO_OZNACZA_DUSZA) (wartosc wystarczy-wrazenie))
-   (not (cecha (atrybut Q_KIM_JESTES_WRAZENIE)))
-   (not (pytanie))
-   (not (konkluzja))
-   =>
-   (assert (pytanie (id Q_KIM_JESTES_WRAZENIE))))
-
-(defrule q-plakaty-cechy
-   (cecha (atrybut Q_KIM_JESTES_WRAZENIE) (wartosc plakaty-z-dziecinstwa))
-   (not (cecha (atrybut Q_PLAKATY_CECHY)))
-   (not (pytanie))
-   (not (konkluzja))
-   =>
-   (assert (pytanie (id Q_PLAKATY_CECHY))))
-
-(defrule q-szybko-i-tanio-cechy
-   (cecha (atrybut Q_KIM_JESTES_WRAZENIE) (wartosc szybko-i-tanio))
-   (not (cecha (atrybut Q_SZYBKO_I_TANIO_CECHY)))
-   (not (pytanie))
-   (not (konkluzja))
-   =>
-   (assert (pytanie (id Q_SZYBKO_I_TANIO_CECHY))))
-
-(defrule q-replika-typ
-   (cecha (atrybut Q_KIM_JESTES_WRAZENIE) (wartosc czy-to-replika))
-   (not (cecha (atrybut Q_REPLIKA_TYP)))
-   (not (pytanie))
-   (not (konkluzja))
-   =>
-   (assert (pytanie (id Q_REPLIKA_TYP))))
-
-(defrule q-czego-od-opon
-   (cecha (atrybut Q_CO_OZNACZA_DUSZA) (wartosc opony-dym-i-halas))
-   (not (cecha (atrybut Q_CZEGO_OD_OPON)))
-   (not (pytanie))
-   (not (konkluzja))
-   =>
-   (assert (pytanie (id Q_CZEGO_OD_OPON))))
-
-(defrule q-jaka-innowacja
-   (cecha (atrybut Q_CO_OZNACZA_DUSZA) (wartosc nowatorska-technika))
-   (not (cecha (atrybut Q_JAKA_INNOWACJA)))
-   (not (pytanie))
-   (not (konkluzja))
-   =>
-   (assert (pytanie (id Q_JAKA_INNOWACJA))))
-
-(defrule q-silnik-z-tylu-typ
-   (cecha (atrybut Q_JAKA_INNOWACJA) (wartosc silnik-w-zlym-miejscu))
-   (not (cecha (atrybut Q_SILNIK_Z_TYLU_TYP)))
-   (not (pytanie))
-   (not (konkluzja))
-   =>
-   (assert (pytanie (id Q_SILNIK_Z_TYLU_TYP))))
 
 (defrule q-dziwactwa-typ
    (cecha (atrybut Q_CO_OZNACZA_DUSZA) (wartosc ekscentrycznosc-i-dziwactwa))
@@ -288,3 +218,87 @@
    (not (konkluzja))
    =>
    (assert (pytanie (id Q_KANAPA_TYP))))
+
+(defrule q-jaka-innowacja
+   (cecha (atrybut Q_CO_OZNACZA_DUSZA) (wartosc nowatorska-technika))
+   (not (cecha (atrybut Q_JAKA_INNOWACJA)))
+   (not (pytanie))
+   (not (konkluzja))
+   =>
+   (assert (pytanie (id Q_JAKA_INNOWACJA))))
+
+(defrule q-silnik-z-tylu-typ
+   (cecha (atrybut Q_JAKA_INNOWACJA) (wartosc silnik-w-zlym-miejscu))
+   (not (cecha (atrybut Q_SILNIK_Z_TYLU_TYP)))
+   (not (pytanie))
+   (not (konkluzja))
+   =>
+   (assert (pytanie (id Q_SILNIK_Z_TYLU_TYP))))
+
+;;; --- GAŁĄŹ 5: Prędkość i niebezpieczeństwo ---
+
+(defrule q-prawdziwa-predkosc-styl
+   (cecha (atrybut Q_CEL_ZAKUPU) (wartosc predkosc-niebezpieczenstwo))
+   (not (cecha (atrybut Q_PRAWDZIWA_PREDKOSC_STYL)))
+   (not (pytanie))
+   (not (konkluzja))
+   =>
+   (assert (pytanie (id Q_PRAWDZIWA_PREDKOSC_STYL))))
+
+(defrule q-jak-zginac
+   (cecha (atrybut Q_PRAWDZIWA_PREDKOSC_STYL) (wartosc mam-zyczenie-smierci))
+   (not (cecha (atrybut Q_JAK_ZGINAC)))
+   (not (pytanie))
+   (not (konkluzja))
+   =>
+   (assert (pytanie (id Q_JAK_ZGINAC))))
+
+(defrule q-drzewo-auto
+   (cecha (atrybut Q_JAK_ZGINAC) (wartosc auto-drzewo-amerykanskie))
+   (not (cecha (atrybut Q_DRZEWO_AUTO)))
+   (not (pytanie))
+   (not (konkluzja))
+   =>
+   (assert (pytanie (id Q_DRZEWO_AUTO))))
+
+(defrule q-kim-jestes-wrazenie
+   (cecha (atrybut Q_PRAWDZIWA_PREDKOSC_STYL) (wartosc kocham-predkosc-pieniadze))
+   (not (cecha (atrybut Q_KIM_JESTES_WRAZENIE)))
+   (not (pytanie))
+   (not (konkluzja))
+   =>
+   (assert (pytanie (id Q_KIM_JESTES_WRAZENIE))))
+
+(defrule q-plakaty-cechy
+   (cecha (atrybut Q_KIM_JESTES_WRAZENIE) (wartosc plakaty-z-dziecinstwa))
+   (not (cecha (atrybut Q_PLAKATY_CECHY)))
+   (not (pytanie))
+   (not (konkluzja))
+   =>
+   (assert (pytanie (id Q_PLAKATY_CECHY))))
+
+(defrule q-replika-typ
+   (cecha (atrybut Q_KIM_JESTES_WRAZENIE) (wartosc czy-to-replika))
+   (not (cecha (atrybut Q_REPLIKA_TYP)))
+   (not (pytanie))
+   (not (konkluzja))
+   =>
+   (assert (pytanie (id Q_REPLIKA_TYP))))
+
+(defrule q-jaka-podrobka
+   (cecha (atrybut Q_PRAWDZIWA_PREDKOSC_STYL) (wartosc podrobki-sa-git))
+   (not (cecha (atrybut Q_JAKA_PODROBKA)))
+   (not (pytanie))
+   (not (konkluzja))
+   =>
+   (assert (pytanie (id Q_JAKA_PODROBKA))))
+
+
+
+
+
+
+
+
+
+
