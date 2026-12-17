@@ -5,7 +5,7 @@ inspirowany schematem decyzyjnym *"What Classic Car Should I Buy?"*.
 
 ## Autorzy
 * Sergiusz Korbanek 164058
-* Piotr Wiśniowski
+* Piotr Wiśniowski 164035
 
 ## Środowisko i wersje bibliotek
 * **Python:** 3.13.18
