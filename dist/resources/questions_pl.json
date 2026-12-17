@@ -11,6 +11,7 @@
     }
   },
 
+
   "Q_DLACZEGO_NUDA": {
     "text": "Taaak? A dlaczego właściwie nudzi Cię niezawodność?",
     "type": "single",
@@ -30,7 +31,7 @@
   },
   "Q_PROSTE_PREFERENCJE": {
     "text": "Jakie cechy prostego klasyka są Ci najbliższe? (możesz zaznaczyć kilka)",
-    "type": "multiple",
+    "type": "single",
     "options": {
       "francuski-minimalizm": "Francuski minimalizm i miękkie zawieszenie na pola",
       "militarny-charakter": "Surowy, militarny rodowód i napęd 4x4",
@@ -46,6 +47,7 @@
       "tylko-szybkie-lekkie": "Wystarczy, że będzie lekki, szybki i zwinny"
     }
   },
+
 
   "Q_JAKI_MANIFEST": {
     "text": "Świetnie. Jaki dokładnie komunikat chcesz wysłać światu?",
@@ -117,7 +119,7 @@
   },
   "Q_SUBKULTURA_CECHY": {
     "text": "Do której wielkiej subkultury chcesz dołączyć? (możesz zaznaczyć kilka)",
-    "type": "multiple",
+    "type": "single",
     "options": {
       "legenda-garbusa": "Największa i najbardziej rozpoznawalna społeczność na świecie",
       "niemiecki-klasyk-torowy": "Fani lekkich, zwinnych niemieckich klasyków z lat 70.",
@@ -145,7 +147,7 @@
   },
   "Q_WOLNE_ALE_SZYBKIE_CECHY": {
     "text": "Jaki klimat ma mieć to wolne auto udające sportowca? (możesz zaznaczyć kilka)",
-    "type": "multiple",
+    "type": "single",
     "options": {
       "niemiecki-mini-corvette": "Niemiecka precyzja i sylwetka jak miniaturowa Corvette",
       "wlosko-niemiecki-klasyk": "Włoskie linie nadwozia połączone z techniką Garbusa",
@@ -176,16 +178,6 @@
       "tak-wole-chevy": "Zgadza się, przyjacielu!"
     }
   },
-  "Q_CZEGO_OD_OPON": {
-    "text": "Czego oczekujesz od opon? (możesz zaznaczyć kilka cech)",
-    "type": "multiple",
-    "options": {
-      "halas-i-dym": "Ma być mnóstwo hałasu i gęstego dymu spod kół",
-      "szacunek-na-osiedlu": "Dozgonnego szacunku na osiedlu przyczep kempingowych",
-      "klasyczny-pony-car": "Klasycznego stylu amerykańskiego pony cara z przełomu lat 60./70.",
-      "amerykanska-ikona-z-tworzywa": "Nadwozia z włókna szklanego i muskularnych błotników"
-    }
-  },
 
 
   "Q_CO_OZNACZA_DUSZA": {
@@ -211,7 +203,7 @@
   },
   "Q_MIKROSAMOCHOD_CECHY": {
     "text": "Co powinno wyróżniać Twój mikrosamochód? (możesz zaznaczyć kilka)",
-    "type": "multiple",
+    "type": "single",
     "options": {
       "drzwi-z-przodu": "Drzwi otwierane do przodu razem z kierownicą",
       "kokpit-mysliwca": "Owiewka jak w myśliwcu i miejsca w układzie tandem",
@@ -276,7 +268,7 @@
     "type": "single",
     "options": {
       "kocham-predkosc-pieniadze": "Kocham prędkość i pieniądze", 
-      "podrobki-sa-git": "Podróbki mi nie przeszkadzają",
+      "podrobki-sa-git": "Wyglądające na szybkie też ujdą",
       "mam-zyczenie-smierci": "Mam prawdziwe życzenie śmierci",
       "amerykanski-sleeper": "Szybko i tanio"
     }
@@ -311,7 +303,7 @@
   },
   "Q_PLAKATY_CECHY": {
     "text": "Które plakaty wisiały nad Twoim łóżkiem? (możesz zaznaczyć kilka)",
-    "type": "multiple",
+    "type": "single",
     "options": {
       "lata-80-klin": "Futurystyczny klin z lat 80. i otwierane do góry drzwi",
       "klasyczna-ikona-v12": "Ponadczasowa, kolekcjonerska legenda wyścigowa z lat 60."
@@ -326,8 +318,8 @@
     }
   },
   "Q_JAKA_PODROBKA": {
-    "text": "Co najbardziej kręci cię w podróbkach? (możesz zaznaczyć kilka)",
-    "type": "multiple",
+    "text": "Jaki ma być twój 'szybki' samochód?",
+    "type": "single",
     "options": {
       "niemiecki-hot-hatch": "Niemiecki pionier klasy hot-hatch",
       "japonski-hot-hatch": "Wysokoobrotowy japoński kieszonkowy przecinak",

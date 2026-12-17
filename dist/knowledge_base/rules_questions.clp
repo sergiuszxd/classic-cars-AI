@@ -153,14 +153,6 @@
    =>
    (assert (pytanie (id Q_WOLE_PCHAC_CHEVY))))
 
-(defrule q-czego-od-opon
-   (cecha (atrybut Q_CO_OZNACZA_DUSZA) (wartosc opony-dym-i-halas))
-   (not (cecha (atrybut Q_CZEGO_OD_OPON)))
-   (not (pytanie))
-   (not (konkluzja))
-   =>
-   (assert (pytanie (id Q_CZEGO_OD_OPON))))
-
 ;;; --- GAŁĄŹ 4: Brak duszy w nowych autach ---
 
 (defrule q-co-oznacza-dusza

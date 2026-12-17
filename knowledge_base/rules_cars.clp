@@ -52,13 +52,12 @@
    =>
    (assert (konkluzja (model ford-model-a))))
 
-(defrule car-willys-jeep-combo
+(defrule car-citroen-2cv
    (profil (kategoria mechaniczny-purysta))
-   (cecha (atrybut Q_PROSTE_PREFERENCJE) (wartosc militarny-charakter))
-   (cecha (atrybut Q_PROSTE_PREFERENCJE) (wartosc otwarte-nadwozie))
+   (cecha (atrybut Q_PROSTE_PREFERENCJE) (wartosc francuski-minimalizm))
    (not (konkluzja))
    =>
-   (assert (konkluzja (model willys-jeep))))
+   (assert (konkluzja (model citroen-2cv))))
 
 (defrule car-willys-jeep
    (profil (kategoria mechaniczny-purysta))
@@ -66,13 +65,6 @@
    (not (konkluzja))
    =>
    (assert (konkluzja (model willys-jeep))))
-
-(defrule car-citroen-2cv
-   (profil (kategoria mechaniczny-purysta))
-   (cecha (atrybut Q_PROSTE_PREFERENCJE) (wartosc francuski-minimalizm))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model citroen-2cv))))
 
 (defrule car-vw-thing
    (profil (kategoria mechaniczny-purysta))
@@ -104,27 +96,6 @@
 
 ;;; --- Gałąź 2: Indywidualista (Manifest) ---
 
-(defrule car-ford-falcon
-   (profil (kategoria indywidualista))
-   (cecha (atrybut Q_PORTFEL_OSZCZEDNOSC) (wartosc amerykanski-kompakt-ford))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model ford-falcon))))
-
-(defrule car-plymouth-valiant
-   (profil (kategoria indywidualista))
-   (cecha (atrybut Q_PORTFEL_OSZCZEDNOSC) (wartosc amerykanski-kompakt-plymouth))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model plymouth-valiant))))
-
-(defrule car-rambler-american
-   (profil (kategoria indywidualista))
-   (cecha (atrybut Q_PORTFEL_OSZCZEDNOSC) (wartosc maksymalna-nisza))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model rambler-american))))
-
 (defrule car-citroen-sm
    (profil (kategoria indywidualista))
    (cecha (atrybut Q_JAKI_MANIFEST) (wartosc statek-matka-paryz))
@@ -138,6 +109,34 @@
    (not (konkluzja))
    =>
    (assert (konkluzja (model chevy-corvair))))
+
+(defrule car-tatra-t87
+   (profil (kategoria indywidualista))
+   (cecha (atrybut Q_JAKI_MANIFEST) (wartosc alternatywna-przyszlosc))
+   (not (konkluzja))
+   =>
+   (assert (konkluzja (model tatra-t87))))
+
+(defrule car-lotus-7
+   (profil (kategoria indywidualista))
+   (cecha (atrybut Q_JAKI_MANIFEST) (wartosc motocykl-bez-rownowagi))
+   (not (konkluzja))
+   =>
+   (assert (konkluzja (model lotus-7))))
+
+(defrule car-vw-type-2-microbus
+   (profil (kategoria indywidualista))
+   (cecha (atrybut Q_JAKI_MANIFEST) (wartosc bogaty-hipis))
+   (not (konkluzja))
+   =>
+   (assert (konkluzja (model vw-type-2-microbus))))
+
+(defrule car-checker-marathon
+   (profil (kategoria indywidualista))
+   (cecha (atrybut Q_JAKI_MANIFEST) (wartosc diner-w-vegas))
+   (not (konkluzja))
+   =>
+   (assert (konkluzja (model checker-marathon))))
 
 (defrule car-amc-pacer
    (profil (kategoria indywidualista))
@@ -161,14 +160,6 @@
    =>
    (assert (konkluzja (model porsche-911))))
 
-(defrule car-bmw-e30-combo
-   (profil (kategoria indywidualista))
-   (cecha (atrybut Q_POWAZNE_PROWADZENIE_CECHY) (wartosc klasyczny-sedan))
-   (cecha (atrybut Q_POWAZNE_PROWADZENIE_CECHY) (wartosc codzienna-uzytecznosc))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model bmw-e30))))
-
 (defrule car-porsche-911-rear
    (profil (kategoria indywidualista))
    (cecha (atrybut Q_POWAZNE_PROWADZENIE_CECHY) (wartosc silnik-z-tylu))
@@ -183,26 +174,26 @@
    =>
    (assert (konkluzja (model bmw-e30))))
 
-(defrule car-bmw-e30-sedan
+(defrule car-ford-falcon
    (profil (kategoria indywidualista))
-   (cecha (atrybut Q_POWAZNE_PROWADZENIE_CECHY) (wartosc klasyczny-sedan))
+   (cecha (atrybut Q_PORTFEL_OSZCZEDNOSC) (wartosc amerykanski-kompakt-ford))
    (not (konkluzja))
    =>
-   (assert (konkluzja (model bmw-e30))))
+   (assert (konkluzja (model ford-falcon))))
 
-(defrule car-bmw-e30-daily
+(defrule car-plymouth-valiant
    (profil (kategoria indywidualista))
-   (cecha (atrybut Q_POWAZNE_PROWADZENIE_CECHY) (wartosc codzienna-uzytecznosc))
+   (cecha (atrybut Q_PORTFEL_OSZCZEDNOSC) (wartosc amerykanski-kompakt-plymouth))
    (not (konkluzja))
    =>
-   (assert (konkluzja (model bmw-e30))))
+   (assert (konkluzja (model plymouth-valiant))))
 
-(defrule car-tatra-t87
+(defrule car-rambler-american
    (profil (kategoria indywidualista))
-   (cecha (atrybut Q_JAKI_MANIFEST) (wartosc alternatywna-przyszlosc))
+   (cecha (atrybut Q_PORTFEL_OSZCZEDNOSC) (wartosc maksymalna-nisza))
    (not (konkluzja))
    =>
-   (assert (konkluzja (model tatra-t87))))
+   (assert (konkluzja (model rambler-american))))
 
 (defrule car-sterling-825
    (profil (kategoria indywidualista))
@@ -224,27 +215,6 @@
    (not (konkluzja))
    =>
    (assert (konkluzja (model isuzu-i-mark))))
-
-(defrule car-lotus-7
-   (profil (kategoria indywidualista))
-   (cecha (atrybut Q_JAKI_MANIFEST) (wartosc motocykl-bez-rownowagi))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model lotus-7))))
-
-(defrule car-vw-type-2-microbus
-   (profil (kategoria indywidualista))
-   (cecha (atrybut Q_JAKI_MANIFEST) (wartosc bogaty-hipis))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model vw-type-2-microbus))))
-
-(defrule car-checker-marathon
-   (profil (kategoria indywidualista))
-   (cecha (atrybut Q_JAKI_MANIFEST) (wartosc diner-w-vegas))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model checker-marathon))))
 
 (defrule car-vw-type-iii
    (profil (kategoria indywidualista))
@@ -388,13 +358,6 @@
    =>
    (assert (konkluzja (model lamborghini-miura))))
 
-(defrule car-ford-mustang
-   (profil (kategoria esteta))
-   (cecha (atrybut Q_WOLE_PCHAC_CHEVY) (wartosc nie-zostaje-przy-fordzie))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model ford-mustang))))
-
 (defrule car-chevy-camaro
    (profil (kategoria esteta))
    (cecha (atrybut Q_WOLE_PCHAC_CHEVY) (wartosc tak-wole-chevy))
@@ -408,87 +371,29 @@
    (not (konkluzja))
    =>
    (assert (konkluzja (model amc-amx))))
-
-(defrule car-fox-body-mustang-combo
-   (profil (kategoria esteta))
-   (cecha (atrybut Q_CZEGO_OD_OPON) (wartosc halas-i-dym))
-   (cecha (atrybut Q_CZEGO_OD_OPON) (wartosc szacunek-na-osiedlu))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model fox-body-mustang))))
-
-(defrule car-fox-body-mustang-single
-   (profil (kategoria esteta))
-   (cecha (atrybut Q_CZEGO_OD_OPON) (wartosc szacunek-na-osiedlu))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model fox-body-mustang))))
-
-(defrule car-ford-mustang-mach-1-combo
-   (profil (kategoria esteta))
-   (cecha (atrybut Q_CZEGO_OD_OPON) (wartosc halas-i-dym))
-   (cecha (atrybut Q_CZEGO_OD_OPON) (wartosc klasyczny-pony-car))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model ford-mustang-mach-1))))
-
-(defrule car-chevy-c3-corvette
-   (profil (kategoria esteta))
-   (cecha (atrybut Q_CZEGO_OD_OPON) (wartosc amerykanska-ikona-z-tworzywa))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model chevy-c3-corvette))))
-
-(defrule car-ford-mustang-mach-1-default
-   (profil (kategoria esteta))
-   (cecha (atrybut Q_CZEGO_OD_OPON) (wartosc klasyczny-pony-car))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model ford-mustang-mach-1))))
-
-(defrule car-ford-mustang-mach-1-smoke
-   (profil (kategoria esteta))
-   (cecha (atrybut Q_CZEGO_OD_OPON) (wartosc halas-i-dym))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model ford-mustang-mach-1))))
    
 ;;; --- Gałąź 4: Poszukiwacz duszy ---
 
-(defrule car-mazda-rx-7
+(defrule car-volvo-p1800
    (profil (kategoria poszukiwacz-duszy))
-   (cecha (atrybut Q_JAKA_INNOWACJA) (wartosc wirujace-trojkaty-wankel))
+   (cecha (atrybut Q_CO_OZNACZA_DUSZA) (wartosc milion-mil-na-elektryce-lucasa))
    (not (konkluzja))
    =>
-   (assert (konkluzja (model mazda-rx-7))))
+   (assert (konkluzja (model volvo-p1800))))
 
-(defrule car-mercedes-benz-300td
+(defrule car-nash-metropolitan
    (profil (kategoria poszukiwacz-duszy))
-   (cecha (atrybut Q_JAKA_INNOWACJA) (wartosc olej-smazalniczy))
+   (cecha (atrybut Q_CO_OZNACZA_DUSZA) (wartosc duchy-43-klawnow))
    (not (konkluzja))
    =>
-   (assert (konkluzja (model mercedes-benz-300td))))
+   (assert (konkluzja (model nash-metropolitan))))
 
-(defrule car-porsche-912
+(defrule car-delorean-dmc-12
    (profil (kategoria poszukiwacz-duszy))
-   (cecha (atrybut Q_SILNIK_Z_TYLU_TYP) (wartosc niemiecki-klasyk-4-cyl))
+   (cecha (atrybut Q_CO_OZNACZA_DUSZA) (wartosc gwiazda-filmowa))
    (not (konkluzja))
    =>
-   (assert (konkluzja (model porsche-912))))
-
-(defrule car-renault-alpine
-   (profil (kategoria poszukiwacz-duszy))
-   (cecha (atrybut Q_SILNIK_Z_TYLU_TYP) (wartosc francuski-rajdowy-klasyk))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model renault-alpine))))
-
-(defrule car-saab-96
-   (profil (kategoria poszukiwacz-duszy))
-   (cecha (atrybut Q_JAKA_INNOWACJA) (wartosc mysleli-ze-buduja-samolot))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model saab-96))))
+   (assert (konkluzja (model delorean-dmc-12))))
 
 (defrule car-amphicar
    (profil (kategoria poszukiwacz-duszy))
@@ -518,14 +423,7 @@
    =>
    (assert (konkluzja (model subaru-360))))
 
-(defrule car-nash-metropolitan
-   (profil (kategoria poszukiwacz-duszy))
-   (cecha (atrybut Q_CO_OZNACZA_DUSZA) (wartosc duchy-43-klawnow))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model nash-metropolitan))))
-
-(defrule car-plymouth-fury
+   (defrule car-plymouth-fury
    (profil (kategoria poszukiwacz-duszy))
    (cecha (atrybut Q_CZYSTE_ZLO_TYP) (wartosc opetany-klasyk-lat-50))
    (not (konkluzja))
@@ -574,22 +472,49 @@
    =>
    (assert (konkluzja (model olds-toronado))))
 
-(defrule car-delorean-dmc-12
+(defrule car-mazda-rx-7
    (profil (kategoria poszukiwacz-duszy))
-   (cecha (atrybut Q_CO_OZNACZA_DUSZA) (wartosc gwiazda-filmowa))
+   (cecha (atrybut Q_JAKA_INNOWACJA) (wartosc wirujace-trojkaty-wankel))
    (not (konkluzja))
    =>
-   (assert (konkluzja (model delorean-dmc-12))))
+   (assert (konkluzja (model mazda-rx-7))))
 
-(defrule car-volvo-p1800
+(defrule car-mercedes-benz-300td
    (profil (kategoria poszukiwacz-duszy))
-   (cecha (atrybut Q_CO_OZNACZA_DUSZA) (wartosc milion-mil-na-elektryce-lucasa))
+   (cecha (atrybut Q_JAKA_INNOWACJA) (wartosc olej-smazalniczy))
    (not (konkluzja))
    =>
-   (assert (konkluzja (model volvo-p1800))))
+   (assert (konkluzja (model mercedes-benz-300td))))
 
+(defrule car-saab-96
+   (profil (kategoria poszukiwacz-duszy))
+   (cecha (atrybut Q_JAKA_INNOWACJA) (wartosc mysleli-ze-buduja-samolot))
+   (not (konkluzja))
+   =>
+   (assert (konkluzja (model saab-96))))
+
+(defrule car-porsche-912
+   (profil (kategoria poszukiwacz-duszy))
+   (cecha (atrybut Q_SILNIK_Z_TYLU_TYP) (wartosc niemiecki-klasyk-4-cyl))
+   (not (konkluzja))
+   =>
+   (assert (konkluzja (model porsche-912))))
+
+(defrule car-renault-alpine
+   (profil (kategoria poszukiwacz-duszy))
+   (cecha (atrybut Q_SILNIK_Z_TYLU_TYP) (wartosc francuski-rajdowy-klasyk))
+   (not (konkluzja))
+   =>
+   (assert (konkluzja (model renault-alpine))))
 
 ;;; --- Gałąź 5: adrenalina ---
+
+(defrule car-dodge-omni-glh
+   (profil (kategoria adrenalina))
+   (cecha (atrybut Q_PRAWDZIWA_PREDKOSC_STYL) (wartosc amerykanski-sleeper))
+   (not (konkluzja))
+   =>
+   (assert (konkluzja (model dodge-omni-glh))))
 
 (defrule car-sunbeam-tiger
    (profil (kategoria adrenalina))
@@ -612,6 +537,13 @@
    =>
    (assert (konkluzja (model ferrari-testarossa))))
 
+(defrule car-porsche-spyder
+   (profil (kategoria adrenalina))
+   (cecha (atrybut Q_JAK_ZGINAC) (wartosc brak-talentu-urwisko))
+   (not (konkluzja))
+   =>
+   (assert (konkluzja (model porsche-spyder))))
+
 (defrule car-camaro-iroc-z
    (profil (kategoria adrenalina))
    (cecha (atrybut Q_DRZEWO_AUTO) (wartosc lata-80-iroc))
@@ -625,13 +557,6 @@
    (not (konkluzja))
    =>
    (assert (konkluzja (model plymouth-road-runner))))
-
-(defrule car-porsche-spyder
-   (profil (kategoria adrenalina))
-   (cecha (atrybut Q_JAK_ZGINAC) (wartosc brak-talentu-urwisko))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model porsche-spyder))))
 
 (defrule car-lancia-stratos
    (profil (kategoria adrenalina))
@@ -654,6 +579,20 @@
    =>
    (assert (konkluzja (model ferrari-250-gto))))
 
+(defrule car-ac-cobra
+   (profil (kategoria adrenalina))
+   (cecha (atrybut Q_REPLIKA_TYP) (wartosc brytyjsko-amerykanski-potwor))
+   (not (konkluzja))
+   =>
+   (assert (konkluzja (model ac-cobra))))
+
+(defrule car-porsche-356-speedster
+   (profil (kategoria adrenalina))
+   (cecha (atrybut Q_REPLIKA_TYP) (wartosc niemiecki-roadster))
+   (not (konkluzja))
+   =>
+   (assert (konkluzja (model porsche-356-speedster))))
+   
 (defrule car-vw-golf-gti-mk1
    (profil (kategoria adrenalina))
    (cecha (atrybut Q_JAKA_PODROBKA) (wartosc niemiecki-hot-hatch))
@@ -682,23 +621,6 @@
    =>
    (assert (konkluzja (model datsun-510))))
 
-(defrule car-dodge-omni-glh
-   (profil (kategoria adrenalina))
-   (cecha (atrybut Q_PRAWDZIWA_PREDKOSC_STYL) (wartosc amerykanski-sleeper))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model dodge-omni-glh))))
 
-(defrule car-ac-cobra
-   (profil (kategoria adrenalina))
-   (cecha (atrybut Q_REPLIKA_TYP) (wartosc brytyjsko-amerykanski-potwor))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model ac-cobra))))
 
-(defrule car-porsche-356-speedster
-   (profil (kategoria adrenalina))
-   (cecha (atrybut Q_REPLIKA_TYP) (wartosc niemiecki-roadster))
-   (not (konkluzja))
-   =>
-   (assert (konkluzja (model porsche-356-speedster))))
+
